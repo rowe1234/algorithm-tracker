@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 03:03:25 UTC",
-  "total_ac": 680,
+  "updated_at": "2026-11-29 11:58:22 UTC",
+  "total_ac": 681,
   "cf_info": {
     "rating": 1451,
     "maxRating": 1495,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 338,
+    "Codeforces": 339,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,6 +24,20 @@
     "Nowcoder": true
   },
   "daily_stats": {
+    "2026-11-29": {
+      "count": 1,
+      "max_rating": 1000,
+      "ratings": [
+        1000
+      ],
+      "problems": [
+        {
+          "rating": 1000,
+          "url": "https://codeforces.com/contest/822/problem/B",
+          "name": "Crossword solving"
+        }
+      ]
+    },
     "2026-11-28": {
       "count": 1,
       "max_rating": 800,
@@ -3103,7 +3117,7 @@
     }
   },
   "rating_dist": {
-    "<1200": 157,
+    "<1200": 158,
     "1200-1399": 56,
     "1400-1599": 48,
     "1600-1899": 31,
@@ -3112,6 +3126,15 @@
     "Unrated": 31
   },
   "recent_submissions": [
+    {
+      "contestId": 822,
+      "index": "B",
+      "name": "Crossword solving",
+      "rating": 1000,
+      "verdict": "OK",
+      "time": "2026-11-29T11:14:52+00:00",
+      "url": "https://codeforces.com/contest/822/problem/B"
+    },
     {
       "contestId": 1454,
       "index": "B",
@@ -3192,15 +3215,6 @@
       "verdict": "OK",
       "time": "2026-11-23T12:44:05+00:00",
       "url": "https://codeforces.com/contest/911/problem/A"
-    },
-    {
-      "contestId": 1791,
-      "index": "E",
-      "name": "Negatives and Positives",
-      "rating": 1100,
-      "verdict": "OK",
-      "time": "2026-11-22T11:39:36+00:00",
-      "url": "https://codeforces.com/contest/1791/problem/E"
     }
   ],
   "cf_rating_history": [
@@ -3420,14 +3434,6 @@
     "Unrated": 5
   },
   "upcoming_contests": [
-    {
-      "platform": "AtCoder",
-      "name": "",
-      "url": "https://atcoder.jp/contests/ahc075",
-      "start": "2026-11-29T10:00:00Z",
-      "duration": 14400,
-      "color": "#a882ff"
-    },
     {
       "platform": "Codeforces",
       "name": "",
