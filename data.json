@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 02:13:55 UTC",
-  "total_ac": 681,
+  "updated_at": "2026-11-30 11:50:03 UTC",
+  "total_ac": 685,
   "cf_info": {
     "rating": 1451,
     "maxRating": 1495,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 339,
+    "Codeforces": 343,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,6 +24,33 @@
     "Nowcoder": true
   },
   "daily_stats": {
+    "2026-11-30": {
+      "count": 4,
+      "max_rating": 0,
+      "ratings": [],
+      "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2288/problem/D",
+          "name": "Satori Komeiji and the Metro"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2288/problem/C",
+          "name": "Reimu Hakurei and the Youkai"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2288/problem/B2",
+          "name": "Yukari Yakumo and the Boundary Stones (Hard Version)"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2288/problem/B1",
+          "name": "Yukari Yakumo and the Boundary Stones (Easy Version)"
+        }
+      ]
+    },
     "2026-11-29": {
       "count": 1,
       "max_rating": 1000,
@@ -3123,9 +3150,72 @@
     "1600-1899": 31,
     "1900-2099": 6,
     ">=2100": 9,
-    "Unrated": 31
+    "Unrated": 35
   },
   "recent_submissions": [
+    {
+      "contestId": 2288,
+      "index": "D",
+      "name": "Satori Komeiji and the Metro",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-11-30T09:21:38+00:00",
+      "url": "https://codeforces.com/contest/2288/problem/D"
+    },
+    {
+      "contestId": 2288,
+      "index": "C",
+      "name": "Reimu Hakurei and the Youkai",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-11-30T06:30:26+00:00",
+      "url": "https://codeforces.com/contest/2288/problem/C"
+    },
+    {
+      "contestId": 2288,
+      "index": "C",
+      "name": "Reimu Hakurei and the Youkai",
+      "rating": null,
+      "verdict": "TIME_LIMIT_EXCEEDED",
+      "time": "2026-11-30T06:26:56+00:00",
+      "url": "https://codeforces.com/contest/2288/problem/C"
+    },
+    {
+      "contestId": 2288,
+      "index": "B2",
+      "name": "Yukari Yakumo and the Boundary Stones (Hard Version)",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-11-30T05:42:58+00:00",
+      "url": "https://codeforces.com/contest/2288/problem/B2"
+    },
+    {
+      "contestId": 2288,
+      "index": "B1",
+      "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-11-30T05:13:12+00:00",
+      "url": "https://codeforces.com/contest/2288/problem/B1"
+    },
+    {
+      "contestId": 2288,
+      "index": "B1",
+      "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
+      "rating": null,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-11-30T05:09:56+00:00",
+      "url": "https://codeforces.com/contest/2288/problem/B1"
+    },
+    {
+      "contestId": 2288,
+      "index": "B1",
+      "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
+      "rating": null,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-11-30T05:06:13+00:00",
+      "url": "https://codeforces.com/contest/2288/problem/B1"
+    },
     {
       "contestId": 822,
       "index": "B",
@@ -3152,69 +3242,6 @@
       "verdict": "RUNTIME_ERROR",
       "time": "2026-11-28T12:33:25+00:00",
       "url": "https://codeforces.com/contest/1454/problem/B"
-    },
-    {
-      "contestId": 2288,
-      "index": "A",
-      "name": "Youmu Konpaku and the Duel",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-11-26T15:11:49+00:00",
-      "url": "https://codeforces.com/contest/2288/problem/A"
-    },
-    {
-      "contestId": 2285,
-      "index": "C",
-      "name": "Max Substitution",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-11-26T09:47:35+00:00",
-      "url": "https://codeforces.com/contest/2285/problem/C"
-    },
-    {
-      "contestId": 120,
-      "index": "A",
-      "name": "Elevator",
-      "rating": 1000,
-      "verdict": "OK",
-      "time": "2026-11-25T15:43:39+00:00",
-      "url": "https://codeforces.com/contest/120/problem/A"
-    },
-    {
-      "contestId": 231,
-      "index": "A",
-      "name": "Team",
-      "rating": 800,
-      "verdict": "OK",
-      "time": "2026-11-24T13:34:29+00:00",
-      "url": "https://codeforces.com/contest/231/problem/A"
-    },
-    {
-      "contestId": 2285,
-      "index": "B",
-      "name": "Diverse String",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-11-23T15:45:52+00:00",
-      "url": "https://codeforces.com/contest/2285/problem/B"
-    },
-    {
-      "contestId": 2285,
-      "index": "A",
-      "name": "Composite Permutation",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-11-23T14:59:15+00:00",
-      "url": "https://codeforces.com/contest/2285/problem/A"
-    },
-    {
-      "contestId": 911,
-      "index": "A",
-      "name": "Nearest Minimums",
-      "rating": 1100,
-      "verdict": "OK",
-      "time": "2026-11-23T12:44:05+00:00",
-      "url": "https://codeforces.com/contest/911/problem/A"
     }
   ],
   "cf_rating_history": [
