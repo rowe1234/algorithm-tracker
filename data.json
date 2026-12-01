@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01 02:08:17 UTC",
-  "total_ac": 688,
+  "updated_at": "2026-12-01 19:20:14 UTC",
+  "total_ac": 693,
   "cf_info": {
     "rating": 1451,
     "maxRating": 1495,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 346,
+    "Codeforces": 351,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -25,10 +25,35 @@
   },
   "daily_stats": {
     "2026-12-01": {
-      "count": 1,
+      "count": 6,
       "max_rating": 0,
       "ratings": [],
       "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2292/problem/D",
+          "name": "Unexpected Precipitation"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2292/problem/C",
+          "name": "Finding Shapes in the Clouds"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2292/problem/B",
+          "name": "Grapefruit Juice"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2292/problem/A",
+          "name": "Picnic for Two"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2289/problem/D",
+          "name": "Problem from Yuzhnouralsk"
+        },
         {
           "rating": null,
           "url": "https://codeforces.com/contest/2289/problem/C",
@@ -3172,9 +3197,81 @@
     "1600-1899": 31,
     "1900-2099": 6,
     ">=2100": 9,
-    "Unrated": 38
+    "Unrated": 43
   },
   "recent_submissions": [
+    {
+      "contestId": 2292,
+      "index": "D",
+      "name": "Unexpected Precipitation",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-01T08:27:07+00:00",
+      "url": "https://codeforces.com/contest/2292/problem/D"
+    },
+    {
+      "contestId": 2292,
+      "index": "C",
+      "name": "Finding Shapes in the Clouds",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-01T07:39:44+00:00",
+      "url": "https://codeforces.com/contest/2292/problem/C"
+    },
+    {
+      "contestId": 2292,
+      "index": "C",
+      "name": "Finding Shapes in the Clouds",
+      "rating": null,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-01T07:38:50+00:00",
+      "url": "https://codeforces.com/contest/2292/problem/C"
+    },
+    {
+      "contestId": 2292,
+      "index": "C",
+      "name": "Finding Shapes in the Clouds",
+      "rating": null,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-01T07:29:10+00:00",
+      "url": "https://codeforces.com/contest/2292/problem/C"
+    },
+    {
+      "contestId": 2292,
+      "index": "B",
+      "name": "Grapefruit Juice",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-01T07:03:19+00:00",
+      "url": "https://codeforces.com/contest/2292/problem/B"
+    },
+    {
+      "contestId": 2292,
+      "index": "B",
+      "name": "Grapefruit Juice",
+      "rating": null,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-01T07:01:14+00:00",
+      "url": "https://codeforces.com/contest/2292/problem/B"
+    },
+    {
+      "contestId": 2292,
+      "index": "A",
+      "name": "Picnic for Two",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-01T06:47:28+00:00",
+      "url": "https://codeforces.com/contest/2292/problem/A"
+    },
+    {
+      "contestId": 2289,
+      "index": "D",
+      "name": "Problem from Yuzhnouralsk",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-01T03:11:49+00:00",
+      "url": "https://codeforces.com/contest/2289/problem/D"
+    },
     {
       "contestId": 2289,
       "index": "C",
@@ -3192,78 +3289,6 @@
       "verdict": "OK",
       "time": "2026-11-30T14:24:20+00:00",
       "url": "https://codeforces.com/contest/2289/problem/B"
-    },
-    {
-      "contestId": 2289,
-      "index": "A",
-      "name": "Problem from Dolgoderevenskoye",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-11-30T12:30:48+00:00",
-      "url": "https://codeforces.com/contest/2289/problem/A"
-    },
-    {
-      "contestId": 2289,
-      "index": "A",
-      "name": "Problem from Dolgoderevenskoye",
-      "rating": null,
-      "verdict": "TIME_LIMIT_EXCEEDED",
-      "time": "2026-11-30T12:29:35+00:00",
-      "url": "https://codeforces.com/contest/2289/problem/A"
-    },
-    {
-      "contestId": 2289,
-      "index": "A",
-      "name": "Problem from Dolgoderevenskoye",
-      "rating": null,
-      "verdict": "TIME_LIMIT_EXCEEDED",
-      "time": "2026-11-30T12:28:09+00:00",
-      "url": "https://codeforces.com/contest/2289/problem/A"
-    },
-    {
-      "contestId": 2288,
-      "index": "D",
-      "name": "Satori Komeiji and the Metro",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-11-30T09:21:38+00:00",
-      "url": "https://codeforces.com/contest/2288/problem/D"
-    },
-    {
-      "contestId": 2288,
-      "index": "C",
-      "name": "Reimu Hakurei and the Youkai",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-11-30T06:30:26+00:00",
-      "url": "https://codeforces.com/contest/2288/problem/C"
-    },
-    {
-      "contestId": 2288,
-      "index": "C",
-      "name": "Reimu Hakurei and the Youkai",
-      "rating": null,
-      "verdict": "TIME_LIMIT_EXCEEDED",
-      "time": "2026-11-30T06:26:56+00:00",
-      "url": "https://codeforces.com/contest/2288/problem/C"
-    },
-    {
-      "contestId": 2288,
-      "index": "B2",
-      "name": "Yukari Yakumo and the Boundary Stones (Hard Version)",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-11-30T05:42:58+00:00",
-      "url": "https://codeforces.com/contest/2288/problem/B2"
-    },
-    {
-      "contestId": 2288,
-      "index": "B1",
-      "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-11-30T05:13:12+00:00",
-      "url": "https://codeforces.com/contest/2288/problem/B1"
     }
   ],
   "cf_rating_history": [
@@ -3483,14 +3508,6 @@
     "Unrated": 5
   },
   "upcoming_contests": [
-    {
-      "platform": "Codeforces",
-      "name": "",
-      "url": "https://codeforces.com/contest/2286",
-      "start": "2026-12-01T14:30:00Z",
-      "duration": 604800,
-      "color": "#00d4ff"
-    },
     {
       "platform": "AtCoder",
       "name": "",
