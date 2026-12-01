@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 11:50:03 UTC",
-  "total_ac": 685,
+  "updated_at": "2026-12-01 02:08:17 UTC",
+  "total_ac": 688,
   "cf_info": {
     "rating": 1451,
     "maxRating": 1495,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 343,
+    "Codeforces": 346,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,11 +24,33 @@
     "Nowcoder": true
   },
   "daily_stats": {
-    "2026-11-30": {
-      "count": 4,
+    "2026-12-01": {
+      "count": 1,
       "max_rating": 0,
       "ratings": [],
       "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2289/problem/C",
+          "name": "Problem from Ust-Katav"
+        }
+      ]
+    },
+    "2026-11-30": {
+      "count": 6,
+      "max_rating": 0,
+      "ratings": [],
+      "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2289/problem/B",
+          "name": "Problem from Chebarkul"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2289/problem/A",
+          "name": "Problem from Dolgoderevenskoye"
+        },
         {
           "rating": null,
           "url": "https://codeforces.com/contest/2288/problem/D",
@@ -3150,9 +3172,54 @@
     "1600-1899": 31,
     "1900-2099": 6,
     ">=2100": 9,
-    "Unrated": 35
+    "Unrated": 38
   },
   "recent_submissions": [
+    {
+      "contestId": 2289,
+      "index": "C",
+      "name": "Problem from Ust-Katav",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-01T01:20:32+00:00",
+      "url": "https://codeforces.com/contest/2289/problem/C"
+    },
+    {
+      "contestId": 2289,
+      "index": "B",
+      "name": "Problem from Chebarkul",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-11-30T14:24:20+00:00",
+      "url": "https://codeforces.com/contest/2289/problem/B"
+    },
+    {
+      "contestId": 2289,
+      "index": "A",
+      "name": "Problem from Dolgoderevenskoye",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-11-30T12:30:48+00:00",
+      "url": "https://codeforces.com/contest/2289/problem/A"
+    },
+    {
+      "contestId": 2289,
+      "index": "A",
+      "name": "Problem from Dolgoderevenskoye",
+      "rating": null,
+      "verdict": "TIME_LIMIT_EXCEEDED",
+      "time": "2026-11-30T12:29:35+00:00",
+      "url": "https://codeforces.com/contest/2289/problem/A"
+    },
+    {
+      "contestId": 2289,
+      "index": "A",
+      "name": "Problem from Dolgoderevenskoye",
+      "rating": null,
+      "verdict": "TIME_LIMIT_EXCEEDED",
+      "time": "2026-11-30T12:28:09+00:00",
+      "url": "https://codeforces.com/contest/2289/problem/A"
+    },
     {
       "contestId": 2288,
       "index": "D",
@@ -3197,51 +3264,6 @@
       "verdict": "OK",
       "time": "2026-11-30T05:13:12+00:00",
       "url": "https://codeforces.com/contest/2288/problem/B1"
-    },
-    {
-      "contestId": 2288,
-      "index": "B1",
-      "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
-      "rating": null,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-11-30T05:09:56+00:00",
-      "url": "https://codeforces.com/contest/2288/problem/B1"
-    },
-    {
-      "contestId": 2288,
-      "index": "B1",
-      "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
-      "rating": null,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-11-30T05:06:13+00:00",
-      "url": "https://codeforces.com/contest/2288/problem/B1"
-    },
-    {
-      "contestId": 822,
-      "index": "B",
-      "name": "Crossword solving",
-      "rating": 1000,
-      "verdict": "OK",
-      "time": "2026-11-29T11:14:52+00:00",
-      "url": "https://codeforces.com/contest/822/problem/B"
-    },
-    {
-      "contestId": 1454,
-      "index": "B",
-      "name": "Unique Bid Auction",
-      "rating": 800,
-      "verdict": "OK",
-      "time": "2026-11-28T12:34:42+00:00",
-      "url": "https://codeforces.com/contest/1454/problem/B"
-    },
-    {
-      "contestId": 1454,
-      "index": "B",
-      "name": "Unique Bid Auction",
-      "rating": 800,
-      "verdict": "RUNTIME_ERROR",
-      "time": "2026-11-28T12:33:25+00:00",
-      "url": "https://codeforces.com/contest/1454/problem/B"
     }
   ],
   "cf_rating_history": [
@@ -3476,6 +3498,14 @@
       "start": "2026-12-05T12:00:00Z",
       "duration": 6000,
       "color": "#a882ff"
+    },
+    {
+      "platform": "Codeforces",
+      "name": "",
+      "url": "https://codeforces.com/contest/2294",
+      "start": "2026-12-05T14:35:00Z",
+      "duration": 7200,
+      "color": "#00d4ff"
     },
     {
       "platform": "Codeforces",
