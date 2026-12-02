@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01 19:20:14 UTC",
-  "total_ac": 693,
+  "updated_at": "2026-12-02 15:47:34 UTC",
+  "total_ac": 699,
   "cf_info": {
     "rating": 1451,
     "maxRating": 1495,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 351,
+    "Codeforces": 357,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,6 +24,49 @@
     "Nowcoder": true
   },
   "daily_stats": {
+    "2026-12-02": {
+      "count": 6,
+      "max_rating": 1600,
+      "ratings": [
+        1500,
+        1600,
+        1500,
+        1500,
+        1500
+      ],
+      "problems": [
+        {
+          "rating": 1500,
+          "url": "https://codeforces.com/contest/1526/problem/C1",
+          "name": "Potions (Easy Version)"
+        },
+        {
+          "rating": 1500,
+          "url": "https://codeforces.com/contest/545/problem/C",
+          "name": "Woodcutters"
+        },
+        {
+          "rating": 1500,
+          "url": "https://codeforces.com/contest/276/problem/C",
+          "name": "Little Girl and Maximum Sum"
+        },
+        {
+          "rating": 1500,
+          "url": "https://codeforces.com/contest/550/problem/A",
+          "name": "Two Substrings"
+        },
+        {
+          "rating": 1600,
+          "url": "https://codeforces.com/contest/1526/problem/C2",
+          "name": "Potions (Hard Version)"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2292/problem/E",
+          "name": "Blush"
+        }
+      ]
+    },
     "2026-12-01": {
       "count": 6,
       "max_rating": 0,
@@ -3193,102 +3236,102 @@
   "rating_dist": {
     "<1200": 158,
     "1200-1399": 56,
-    "1400-1599": 48,
-    "1600-1899": 31,
+    "1400-1599": 52,
+    "1600-1899": 32,
     "1900-2099": 6,
     ">=2100": 9,
-    "Unrated": 43
+    "Unrated": 44
   },
   "recent_submissions": [
     {
-      "contestId": 2292,
-      "index": "D",
-      "name": "Unexpected Precipitation",
-      "rating": null,
+      "contestId": 1526,
+      "index": "C1",
+      "name": "Potions (Easy Version)",
+      "rating": 1500,
       "verdict": "OK",
-      "time": "2026-12-01T08:27:07+00:00",
-      "url": "https://codeforces.com/contest/2292/problem/D"
+      "time": "2026-12-02T12:00:13+00:00",
+      "url": "https://codeforces.com/contest/1526/problem/C1"
     },
     {
-      "contestId": 2292,
-      "index": "C",
-      "name": "Finding Shapes in the Clouds",
-      "rating": null,
+      "contestId": 1526,
+      "index": "C2",
+      "name": "Potions (Hard Version)",
+      "rating": 1600,
       "verdict": "OK",
-      "time": "2026-12-01T07:39:44+00:00",
-      "url": "https://codeforces.com/contest/2292/problem/C"
+      "time": "2026-12-02T12:00:01+00:00",
+      "url": "https://codeforces.com/contest/1526/problem/C2"
     },
     {
-      "contestId": 2292,
-      "index": "C",
-      "name": "Finding Shapes in the Clouds",
-      "rating": null,
+      "contestId": 1526,
+      "index": "C2",
+      "name": "Potions (Hard Version)",
+      "rating": 1600,
       "verdict": "WRONG_ANSWER",
-      "time": "2026-12-01T07:38:50+00:00",
-      "url": "https://codeforces.com/contest/2292/problem/C"
+      "time": "2026-12-02T11:51:24+00:00",
+      "url": "https://codeforces.com/contest/1526/problem/C2"
     },
     {
-      "contestId": 2292,
+      "contestId": 545,
       "index": "C",
-      "name": "Finding Shapes in the Clouds",
-      "rating": null,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-12-01T07:29:10+00:00",
-      "url": "https://codeforces.com/contest/2292/problem/C"
-    },
-    {
-      "contestId": 2292,
-      "index": "B",
-      "name": "Grapefruit Juice",
-      "rating": null,
+      "name": "Woodcutters",
+      "rating": 1500,
       "verdict": "OK",
-      "time": "2026-12-01T07:03:19+00:00",
-      "url": "https://codeforces.com/contest/2292/problem/B"
+      "time": "2026-12-02T11:24:07+00:00",
+      "url": "https://codeforces.com/contest/545/problem/C"
     },
     {
-      "contestId": 2292,
-      "index": "B",
-      "name": "Grapefruit Juice",
-      "rating": null,
+      "contestId": 545,
+      "index": "C",
+      "name": "Woodcutters",
+      "rating": 1500,
       "verdict": "WRONG_ANSWER",
-      "time": "2026-12-01T07:01:14+00:00",
-      "url": "https://codeforces.com/contest/2292/problem/B"
+      "time": "2026-12-02T11:23:34+00:00",
+      "url": "https://codeforces.com/contest/545/problem/C"
     },
     {
-      "contestId": 2292,
+      "contestId": 276,
+      "index": "C",
+      "name": "Little Girl and Maximum Sum",
+      "rating": 1500,
+      "verdict": "OK",
+      "time": "2026-12-02T10:04:58+00:00",
+      "url": "https://codeforces.com/contest/276/problem/C"
+    },
+    {
+      "contestId": 276,
+      "index": "C",
+      "name": "Little Girl and Maximum Sum",
+      "rating": 1500,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-02T10:04:08+00:00",
+      "url": "https://codeforces.com/contest/276/problem/C"
+    },
+    {
+      "contestId": 550,
       "index": "A",
-      "name": "Picnic for Two",
-      "rating": null,
+      "name": "Two Substrings",
+      "rating": 1500,
       "verdict": "OK",
-      "time": "2026-12-01T06:47:28+00:00",
-      "url": "https://codeforces.com/contest/2292/problem/A"
+      "time": "2026-12-02T08:03:02+00:00",
+      "url": "https://codeforces.com/contest/550/problem/A"
     },
     {
-      "contestId": 2289,
-      "index": "D",
-      "name": "Problem from Yuzhnouralsk",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-01T03:11:49+00:00",
-      "url": "https://codeforces.com/contest/2289/problem/D"
+      "contestId": 550,
+      "index": "A",
+      "name": "Two Substrings",
+      "rating": 1500,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-02T07:51:42+00:00",
+      "url": "https://codeforces.com/contest/550/problem/A"
     },
     {
-      "contestId": 2289,
-      "index": "C",
-      "name": "Problem from Ust-Katav",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-01T01:20:32+00:00",
-      "url": "https://codeforces.com/contest/2289/problem/C"
-    },
-    {
-      "contestId": 2289,
-      "index": "B",
-      "name": "Problem from Chebarkul",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-11-30T14:24:20+00:00",
-      "url": "https://codeforces.com/contest/2289/problem/B"
+      "contestId": 550,
+      "index": "A",
+      "name": "Two Substrings",
+      "rating": 1500,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-02T07:50:30+00:00",
+      "url": "https://codeforces.com/contest/550/problem/A"
     }
   ],
   "cf_rating_history": [
@@ -3575,9 +3618,25 @@
     {
       "platform": "AtCoder",
       "name": "",
+      "url": "https://atcoder.jp/contests/abc490",
+      "start": "2026-12-26T12:00:00Z",
+      "duration": 6000,
+      "color": "#a882ff"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "",
       "url": "https://atcoder.jp/contests/agc081",
       "start": "2026-12-27T12:00:00Z",
       "duration": 10800,
+      "color": "#a882ff"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "",
+      "url": "https://atcoder.jp/contests/abc491",
+      "start": "2027-01-02T12:00:00Z",
+      "duration": 6000,
       "color": "#a882ff"
     },
     {
