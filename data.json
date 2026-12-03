@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02 15:47:34 UTC",
-  "total_ac": 699,
+  "updated_at": "2026-12-03 18:11:21 UTC",
+  "total_ac": 700,
   "cf_info": {
     "rating": 1451,
     "maxRating": 1495,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 357,
+    "Codeforces": 358,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,6 +24,20 @@
     "Nowcoder": true
   },
   "daily_stats": {
+    "2026-12-03": {
+      "count": 1,
+      "max_rating": 900,
+      "ratings": [
+        900
+      ],
+      "problems": [
+        {
+          "rating": 900,
+          "url": "https://codeforces.com/contest/1354/problem/A",
+          "name": "Alarm Clock"
+        }
+      ]
+    },
     "2026-12-02": {
       "count": 6,
       "max_rating": 1600,
@@ -3234,7 +3248,7 @@
     }
   },
   "rating_dist": {
-    "<1200": 158,
+    "<1200": 159,
     "1200-1399": 56,
     "1400-1599": 52,
     "1600-1899": 32,
@@ -3243,6 +3257,15 @@
     "Unrated": 44
   },
   "recent_submissions": [
+    {
+      "contestId": 1354,
+      "index": "A",
+      "name": "Alarm Clock",
+      "rating": 900,
+      "verdict": "OK",
+      "time": "2026-12-03T15:50:40+00:00",
+      "url": "https://codeforces.com/contest/1354/problem/A"
+    },
     {
       "contestId": 1526,
       "index": "C1",
@@ -3322,15 +3345,6 @@
       "rating": 1500,
       "verdict": "WRONG_ANSWER",
       "time": "2026-12-02T07:51:42+00:00",
-      "url": "https://codeforces.com/contest/550/problem/A"
-    },
-    {
-      "contestId": 550,
-      "index": "A",
-      "name": "Two Substrings",
-      "rating": 1500,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-12-02T07:50:30+00:00",
       "url": "https://codeforces.com/contest/550/problem/A"
     }
   ],
