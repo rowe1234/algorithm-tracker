@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 09:48:15 UTC",
+  "updated_at": "2026-12-05 18:47:49 UTC",
   "total_ac": 704,
   "cf_info": {
     "rating": 1451,
@@ -3636,22 +3636,6 @@
   },
   "upcoming_contests": [
     {
-      "platform": "AtCoder",
-      "name": "",
-      "url": "https://atcoder.jp/contests/abc487",
-      "start": "2026-12-05T12:00:00Z",
-      "duration": 6000,
-      "color": "#a882ff"
-    },
-    {
-      "platform": "Codeforces",
-      "name": "",
-      "url": "https://codeforces.com/contest/2294",
-      "start": "2026-12-05T14:35:00Z",
-      "duration": 7200,
-      "color": "#00d4ff"
-    },
-    {
       "platform": "Codeforces",
       "name": "",
       "url": "https://codeforces.com/contest/2291",
@@ -3665,6 +3649,14 @@
       "url": "https://codeforces.com/contest/2282",
       "start": "2026-12-08T14:35:00Z",
       "duration": 9000,
+      "color": "#00d4ff"
+    },
+    {
+      "platform": "Codeforces",
+      "name": "",
+      "url": "https://codeforces.com/contest/2295",
+      "start": "2026-12-11T14:35:00Z",
+      "duration": 8100,
       "color": "#00d4ff"
     },
     {
