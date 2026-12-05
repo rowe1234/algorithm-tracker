@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 01:23:57 UTC",
-  "total_ac": 701,
+  "updated_at": "2026-12-05 09:48:15 UTC",
+  "total_ac": 704,
   "cf_info": {
     "rating": 1451,
     "maxRating": 1495,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 359,
+    "Codeforces": 362,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,6 +24,32 @@
     "Nowcoder": true
   },
   "daily_stats": {
+    "2026-12-05": {
+      "count": 3,
+      "max_rating": 1600,
+      "ratings": [
+        1600,
+        1500,
+        1600
+      ],
+      "problems": [
+        {
+          "rating": 1500,
+          "url": "https://codeforces.com/contest/550/problem/C",
+          "name": "Divisibility by Eight"
+        },
+        {
+          "rating": 1600,
+          "url": "https://codeforces.com/contest/1458/problem/A",
+          "name": "Row GCD"
+        },
+        {
+          "rating": 1600,
+          "url": "https://codeforces.com/contest/1398/problem/C",
+          "name": "Good Subarrays"
+        }
+      ]
+    },
     "2026-12-04": {
       "count": 1,
       "max_rating": 1500,
@@ -199,18 +225,20 @@
     },
     "2026-11-26": {
       "count": 2,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1400,
+      "ratings": [
+        1400
+      ],
       "problems": [
+        {
+          "rating": 1400,
+          "url": "https://codeforces.com/contest/2285/problem/C",
+          "name": "Max Substitution"
+        },
         {
           "rating": null,
           "url": "https://codeforces.com/contest/2288/problem/A",
           "name": "Youmu Konpaku and the Duel"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2285/problem/C",
-          "name": "Max Substitution"
         }
       ]
     },
@@ -246,23 +274,25 @@
       "count": 3,
       "max_rating": 1100,
       "ratings": [
+        1100,
+        800,
         1100
       ],
       "problems": [
         {
-          "rating": 1100,
-          "url": "https://codeforces.com/contest/911/problem/A",
-          "name": "Nearest Minimums"
+          "rating": 800,
+          "url": "https://codeforces.com/contest/2285/problem/A",
+          "name": "Composite Permutation"
         },
         {
-          "rating": null,
+          "rating": 1100,
           "url": "https://codeforces.com/contest/2285/problem/B",
           "name": "Diverse String"
         },
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2285/problem/A",
-          "name": "Composite Permutation"
+          "rating": 1100,
+          "url": "https://codeforces.com/contest/911/problem/A",
+          "name": "Nearest Minimums"
         }
       ]
     },
@@ -386,9 +416,16 @@
     },
     "2026-11-12": {
       "count": 6,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1400,
+      "ratings": [
+        1400
+      ],
       "problems": [
+        {
+          "rating": 1400,
+          "url": "https://codeforces.com/contest/2280/problem/C",
+          "name": "Reverse and Double"
+        },
         {
           "rating": null,
           "url": "https://codeforces.com/contest/2290/problem/E",
@@ -413,21 +450,18 @@
           "rating": null,
           "url": "https://codeforces.com/contest/2290/problem/A",
           "name": "Three Piles"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2280/problem/C",
-          "name": "Reverse and Double"
         }
       ]
     },
     "2026-11-11": {
       "count": 1,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1000,
+      "ratings": [
+        1000
+      ],
       "problems": [
         {
-          "rating": null,
+          "rating": 1000,
           "url": "https://codeforces.com/contest/2280/problem/B",
           "name": "Secret String Patterns"
         }
@@ -435,11 +469,13 @@
     },
     "2026-11-10": {
       "count": 1,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1300,
+      "ratings": [
+        1300
+      ],
       "problems": [
         {
-          "rating": null,
+          "rating": 1300,
           "url": "https://codeforces.com/contest/2284/problem/C1",
           "name": "Disgusting + GCD (Constructive Version)"
         }
@@ -447,11 +483,13 @@
     },
     "2026-11-09": {
       "count": 1,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1100,
+      "ratings": [
+        1100
+      ],
       "problems": [
         {
-          "rating": null,
+          "rating": 1100,
           "url": "https://codeforces.com/contest/2284/problem/B",
           "name": "Introduction to the Niche Internet"
         }
@@ -461,6 +499,7 @@
       "count": 3,
       "max_rating": 1100,
       "ratings": [
+        1000,
         1100,
         800
       ],
@@ -471,14 +510,14 @@
           "name": "Yet Another Promotion"
         },
         {
+          "rating": 1000,
+          "url": "https://codeforces.com/contest/2280/problem/A",
+          "name": "Are They the Same?"
+        },
+        {
           "rating": 1100,
           "url": "https://codeforces.com/contest/1793/problem/B",
           "name": "Fedya and Array"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2280/problem/A",
-          "name": "Are They the Same?"
         }
       ]
     },
@@ -486,23 +525,25 @@
       "count": 3,
       "max_rating": 800,
       "ratings": [
+        800,
+        800,
         800
       ],
       "problems": [
         {
           "rating": 800,
-          "url": "https://codeforces.com/contest/71/problem/A",
-          "name": "Way Too Long Words"
-        },
-        {
-          "rating": null,
           "url": "https://codeforces.com/contest/2284/problem/A2",
           "name": "15K4JR3B (Hard Version)"
         },
         {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2284/problem/A1",
           "name": "15K4JR3B (Easy Version)"
+        },
+        {
+          "rating": 800,
+          "url": "https://codeforces.com/contest/71/problem/A",
+          "name": "Way Too Long Words"
         }
       ]
     },
@@ -530,23 +571,25 @@
       "count": 3,
       "max_rating": 1300,
       "ratings": [
+        800,
+        800,
         1300
       ],
       "problems": [
         {
-          "rating": 1300,
-          "url": "https://codeforces.com/contest/1676/problem/F",
-          "name": "Longest Strike"
-        },
-        {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2283/problem/B",
           "name": "Rhythmic String"
         },
         {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2283/problem/A",
           "name": "Numbers on the Board"
+        },
+        {
+          "rating": 1300,
+          "url": "https://codeforces.com/contest/1676/problem/F",
+          "name": "Longest Strike"
         }
       ]
     },
@@ -630,33 +673,39 @@
     },
     "2026-11-01": {
       "count": 5,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1400,
+      "ratings": [
+        1200,
+        1400,
+        1000,
+        800,
+        800
+      ],
       "problems": [
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2278/problem/D",
-          "name": "Lock and Unlock"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2278/problem/E",
-          "name": "Swap and Negate"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2278/problem/C",
-          "name": "Math and Physics"
-        },
-        {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2278/problem/B",
           "name": "Stakes and Shapes"
         },
         {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2278/problem/A",
           "name": "Fraction and Six"
+        },
+        {
+          "rating": 1000,
+          "url": "https://codeforces.com/contest/2278/problem/C",
+          "name": "Math and Physics"
+        },
+        {
+          "rating": 1200,
+          "url": "https://codeforces.com/contest/2278/problem/D",
+          "name": "Lock and Unlock"
+        },
+        {
+          "rating": 1400,
+          "url": "https://codeforces.com/contest/2278/problem/E",
+          "name": "Swap and Negate"
         }
       ]
     },
@@ -772,23 +821,27 @@
     },
     "2026-10-27": {
       "count": 3,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1300,
+      "ratings": [
+        1300,
+        1000,
+        800
+      ],
       "problems": [
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2272/problem/C",
-          "name": "Yet Another Black Cell Problem"
+          "rating": 800,
+          "url": "https://codeforces.com/contest/2272/problem/A",
+          "name": "Maximize One MEX"
         },
         {
-          "rating": null,
+          "rating": 1000,
           "url": "https://codeforces.com/contest/2272/problem/B",
           "name": "Frogs Jump"
         },
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2272/problem/A",
-          "name": "Maximize One MEX"
+          "rating": 1300,
+          "url": "https://codeforces.com/contest/2272/problem/C",
+          "name": "Yet Another Black Cell Problem"
         }
       ]
     },
@@ -846,30 +899,33 @@
     },
     "2026-10-24": {
       "count": 4,
-      "max_rating": 1200,
+      "max_rating": 1300,
       "ratings": [
+        1300,
+        900,
+        800,
         1200
       ],
       "problems": [
+        {
+          "rating": 800,
+          "url": "https://codeforces.com/contest/2277/problem/A",
+          "name": "Subset Selecting"
+        },
+        {
+          "rating": 900,
+          "url": "https://codeforces.com/contest/2277/problem/B",
+          "name": "Sequence Decreasing"
+        },
         {
           "rating": 1200,
           "url": "https://codeforces.com/contest/1822/problem/D",
           "name": "Super-Permutation"
         },
         {
-          "rating": null,
+          "rating": 1300,
           "url": "https://codeforces.com/contest/2277/problem/C",
           "name": "Edge Addeleting"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2277/problem/B",
-          "name": "Sequence Decreasing"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2277/problem/A",
-          "name": "Subset Selecting"
         }
       ]
     },
@@ -3262,15 +3318,69 @@
     }
   },
   "rating_dist": {
-    "<1200": 159,
-    "1200-1399": 56,
-    "1400-1599": 53,
-    "1600-1899": 32,
+    "<1200": 175,
+    "1200-1399": 60,
+    "1400-1599": 57,
+    "1600-1899": 34,
     "1900-2099": 6,
     ">=2100": 9,
-    "Unrated": 44
+    "Unrated": 21
   },
   "recent_submissions": [
+    {
+      "contestId": 1458,
+      "index": "A",
+      "name": "Row GCD",
+      "rating": 1600,
+      "verdict": "OK",
+      "time": "2026-12-05T06:07:40+00:00",
+      "url": "https://codeforces.com/contest/1458/problem/A"
+    },
+    {
+      "contestId": 1458,
+      "index": "A",
+      "name": "Row GCD",
+      "rating": 1600,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-05T06:06:04+00:00",
+      "url": "https://codeforces.com/contest/1458/problem/A"
+    },
+    {
+      "contestId": 1458,
+      "index": "A",
+      "name": "Row GCD",
+      "rating": 1600,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-05T06:05:35+00:00",
+      "url": "https://codeforces.com/contest/1458/problem/A"
+    },
+    {
+      "contestId": 550,
+      "index": "C",
+      "name": "Divisibility by Eight",
+      "rating": 1500,
+      "verdict": "OK",
+      "time": "2026-12-05T05:55:47+00:00",
+      "url": "https://codeforces.com/contest/550/problem/C"
+    },
+    {
+      "contestId": 1398,
+      "index": "C",
+      "name": "Good Subarrays",
+      "rating": 1600,
+      "verdict": "OK",
+      "time": "2026-12-05T05:20:26+00:00",
+      "url": "https://codeforces.com/contest/1398/problem/C"
+    },
+    {
+      "contestId": 1398,
+      "index": "C",
+      "name": "Good Subarrays",
+      "rating": 1600,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-05T05:18:39+00:00",
+      "url": "https://codeforces.com/contest/1398/problem/C"
+    },
     {
       "contestId": 1338,
       "index": "A",
@@ -3306,60 +3416,6 @@
       "verdict": "OK",
       "time": "2026-12-02T12:00:01+00:00",
       "url": "https://codeforces.com/contest/1526/problem/C2"
-    },
-    {
-      "contestId": 1526,
-      "index": "C2",
-      "name": "Potions (Hard Version)",
-      "rating": 1600,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-12-02T11:51:24+00:00",
-      "url": "https://codeforces.com/contest/1526/problem/C2"
-    },
-    {
-      "contestId": 545,
-      "index": "C",
-      "name": "Woodcutters",
-      "rating": 1500,
-      "verdict": "OK",
-      "time": "2026-12-02T11:24:07+00:00",
-      "url": "https://codeforces.com/contest/545/problem/C"
-    },
-    {
-      "contestId": 545,
-      "index": "C",
-      "name": "Woodcutters",
-      "rating": 1500,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-12-02T11:23:34+00:00",
-      "url": "https://codeforces.com/contest/545/problem/C"
-    },
-    {
-      "contestId": 276,
-      "index": "C",
-      "name": "Little Girl and Maximum Sum",
-      "rating": 1500,
-      "verdict": "OK",
-      "time": "2026-12-02T10:04:58+00:00",
-      "url": "https://codeforces.com/contest/276/problem/C"
-    },
-    {
-      "contestId": 276,
-      "index": "C",
-      "name": "Little Girl and Maximum Sum",
-      "rating": 1500,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-12-02T10:04:08+00:00",
-      "url": "https://codeforces.com/contest/276/problem/C"
-    },
-    {
-      "contestId": 550,
-      "index": "A",
-      "name": "Two Substrings",
-      "rating": 1500,
-      "verdict": "OK",
-      "time": "2026-12-02T08:03:02+00:00",
-      "url": "https://codeforces.com/contest/550/problem/A"
     }
   ],
   "cf_rating_history": [
