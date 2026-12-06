@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 08:53:56 UTC",
-  "total_ac": 704,
+  "updated_at": "2026-12-06 17:54:10 UTC",
+  "total_ac": 707,
   "cf_info": {
     "rating": 1451,
     "maxRating": 1495,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 362,
+    "Codeforces": 365,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,6 +24,32 @@
     "Nowcoder": true
   },
   "daily_stats": {
+    "2026-12-06": {
+      "count": 3,
+      "max_rating": 1600,
+      "ratings": [
+        1600,
+        1500,
+        1500
+      ],
+      "problems": [
+        {
+          "rating": 1500,
+          "url": "https://codeforces.com/contest/1542/problem/B",
+          "name": "Plus and Multiply"
+        },
+        {
+          "rating": 1500,
+          "url": "https://codeforces.com/contest/1201/problem/B",
+          "name": "Zero Array"
+        },
+        {
+          "rating": 1600,
+          "url": "https://codeforces.com/contest/1349/problem/A",
+          "name": "Orac and LCM"
+        }
+      ]
+    },
     "2026-12-05": {
       "count": 3,
       "max_rating": 1600,
@@ -3320,13 +3346,76 @@
   "rating_dist": {
     "<1200": 175,
     "1200-1399": 60,
-    "1400-1599": 57,
-    "1600-1899": 34,
+    "1400-1599": 59,
+    "1600-1899": 35,
     "1900-2099": 6,
     ">=2100": 9,
     "Unrated": 21
   },
   "recent_submissions": [
+    {
+      "contestId": 1349,
+      "index": "A",
+      "name": "Orac and LCM",
+      "rating": 1600,
+      "verdict": "OK",
+      "time": "2026-12-06T14:31:34+00:00",
+      "url": "https://codeforces.com/contest/1349/problem/A"
+    },
+    {
+      "contestId": 1542,
+      "index": "B",
+      "name": "Plus and Multiply",
+      "rating": 1500,
+      "verdict": "OK",
+      "time": "2026-12-06T11:45:38+00:00",
+      "url": "https://codeforces.com/contest/1542/problem/B"
+    },
+    {
+      "contestId": 1201,
+      "index": "B",
+      "name": "Zero Array",
+      "rating": 1500,
+      "verdict": "OK",
+      "time": "2026-12-06T10:10:50+00:00",
+      "url": "https://codeforces.com/contest/1201/problem/B"
+    },
+    {
+      "contestId": 1201,
+      "index": "B",
+      "name": "Zero Array",
+      "rating": 1500,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-06T10:10:13+00:00",
+      "url": "https://codeforces.com/contest/1201/problem/B"
+    },
+    {
+      "contestId": 1201,
+      "index": "B",
+      "name": "Zero Array",
+      "rating": 1500,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-06T10:01:46+00:00",
+      "url": "https://codeforces.com/contest/1201/problem/B"
+    },
+    {
+      "contestId": 1201,
+      "index": "B",
+      "name": "Zero Array",
+      "rating": 1500,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-06T09:43:27+00:00",
+      "url": "https://codeforces.com/contest/1201/problem/B"
+    },
+    {
+      "contestId": 1201,
+      "index": "B",
+      "name": "Zero Array",
+      "rating": 1500,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-06T09:28:53+00:00",
+      "url": "https://codeforces.com/contest/1201/problem/B"
+    },
     {
       "contestId": 1458,
       "index": "A",
@@ -3353,69 +3442,6 @@
       "verdict": "WRONG_ANSWER",
       "time": "2026-12-05T06:05:35+00:00",
       "url": "https://codeforces.com/contest/1458/problem/A"
-    },
-    {
-      "contestId": 550,
-      "index": "C",
-      "name": "Divisibility by Eight",
-      "rating": 1500,
-      "verdict": "OK",
-      "time": "2026-12-05T05:55:47+00:00",
-      "url": "https://codeforces.com/contest/550/problem/C"
-    },
-    {
-      "contestId": 1398,
-      "index": "C",
-      "name": "Good Subarrays",
-      "rating": 1600,
-      "verdict": "OK",
-      "time": "2026-12-05T05:20:26+00:00",
-      "url": "https://codeforces.com/contest/1398/problem/C"
-    },
-    {
-      "contestId": 1398,
-      "index": "C",
-      "name": "Good Subarrays",
-      "rating": 1600,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-12-05T05:18:39+00:00",
-      "url": "https://codeforces.com/contest/1398/problem/C"
-    },
-    {
-      "contestId": 1338,
-      "index": "A",
-      "name": "Powered Addition",
-      "rating": 1500,
-      "verdict": "OK",
-      "time": "2026-12-04T14:00:53+00:00",
-      "url": "https://codeforces.com/contest/1338/problem/A"
-    },
-    {
-      "contestId": 1354,
-      "index": "A",
-      "name": "Alarm Clock",
-      "rating": 900,
-      "verdict": "OK",
-      "time": "2026-12-03T15:50:40+00:00",
-      "url": "https://codeforces.com/contest/1354/problem/A"
-    },
-    {
-      "contestId": 1526,
-      "index": "C1",
-      "name": "Potions (Easy Version)",
-      "rating": 1500,
-      "verdict": "OK",
-      "time": "2026-12-02T12:00:13+00:00",
-      "url": "https://codeforces.com/contest/1526/problem/C1"
-    },
-    {
-      "contestId": 1526,
-      "index": "C2",
-      "name": "Potions (Hard Version)",
-      "rating": 1600,
-      "verdict": "OK",
-      "time": "2026-12-02T12:00:01+00:00",
-      "url": "https://codeforces.com/contest/1526/problem/C2"
     }
   ],
   "cf_rating_history": [
@@ -3666,6 +3692,14 @@
       "start": "2026-12-12T12:00:00Z",
       "duration": 6000,
       "color": "#a882ff"
+    },
+    {
+      "platform": "Codeforces",
+      "name": "",
+      "url": "https://codeforces.com/contest/2296",
+      "start": "2026-12-13T08:05:00Z",
+      "duration": 18000,
+      "color": "#00d4ff"
     },
     {
       "platform": "AtCoder",
