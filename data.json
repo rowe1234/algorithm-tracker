@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 07:44:16 UTC",
-  "total_ac": 718,
+  "updated_at": "2026-12-08 19:49:10 UTC",
+  "total_ac": 719,
   "cf_info": {
     "rating": 1451,
     "maxRating": 1495,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 376,
+    "Codeforces": 377,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -25,10 +25,15 @@
   },
   "daily_stats": {
     "2026-12-08": {
-      "count": 4,
+      "count": 5,
       "max_rating": 0,
       "ratings": [],
       "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2282/problem/A",
+          "name": "Nearest Exit"
+        },
         {
           "rating": null,
           "url": "https://codeforces.com/contest/2294/problem/D",
@@ -3419,9 +3424,18 @@
     "1600-1899": 35,
     "1900-2099": 6,
     ">=2100": 9,
-    "Unrated": 32
+    "Unrated": 33
   },
   "recent_submissions": [
+    {
+      "contestId": 2282,
+      "index": "A",
+      "name": "Nearest Exit",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-08T14:38:33+00:00",
+      "url": "https://codeforces.com/contest/2282/problem/A"
+    },
     {
       "contestId": 2294,
       "index": "D",
@@ -3502,15 +3516,6 @@
       "verdict": "OK",
       "time": "2026-12-07T06:16:32+00:00",
       "url": "https://codeforces.com/contest/2286/problem/G"
-    },
-    {
-      "contestId": 2286,
-      "index": "F",
-      "name": "Polycarp's New Job",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-07T06:00:18+00:00",
-      "url": "https://codeforces.com/contest/2286/problem/F"
     }
   ],
   "cf_rating_history": [
@@ -3730,22 +3735,6 @@
     "Unrated": 5
   },
   "upcoming_contests": [
-    {
-      "platform": "Codeforces",
-      "name": "",
-      "url": "https://codeforces.com/contest/2291",
-      "start": "2026-12-08T11:00:00Z",
-      "duration": 1209600,
-      "color": "#00d4ff"
-    },
-    {
-      "platform": "Codeforces",
-      "name": "",
-      "url": "https://codeforces.com/contest/2282",
-      "start": "2026-12-08T14:35:00Z",
-      "duration": 9000,
-      "color": "#00d4ff"
-    },
     {
       "platform": "Codeforces",
       "name": "",
