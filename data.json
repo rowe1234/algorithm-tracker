@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 04:48:09 UTC",
-  "total_ac": 719,
+  "updated_at": "2026-12-09 18:59:09 UTC",
+  "total_ac": 720,
   "cf_info": {
     "rating": 1451,
     "maxRating": 1495,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 377,
+    "Codeforces": 378,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,6 +24,20 @@
     "Nowcoder": true
   },
   "daily_stats": {
+    "2026-12-09": {
+      "count": 1,
+      "max_rating": 1300,
+      "ratings": [
+        1300
+      ],
+      "problems": [
+        {
+          "rating": 1300,
+          "url": "https://codeforces.com/contest/36/problem/A",
+          "name": "Extra-terrestrial Intelligence"
+        }
+      ]
+    },
     "2026-12-08": {
       "count": 5,
       "max_rating": 0,
@@ -3419,7 +3433,7 @@
   },
   "rating_dist": {
     "<1200": 175,
-    "1200-1399": 60,
+    "1200-1399": 61,
     "1400-1599": 59,
     "1600-1899": 35,
     "1900-2099": 6,
@@ -3427,6 +3441,24 @@
     "Unrated": 33
   },
   "recent_submissions": [
+    {
+      "contestId": 36,
+      "index": "A",
+      "name": "Extra-terrestrial Intelligence",
+      "rating": 1300,
+      "verdict": "OK",
+      "time": "2026-12-09T13:18:48+00:00",
+      "url": "https://codeforces.com/contest/36/problem/A"
+    },
+    {
+      "contestId": 36,
+      "index": "A",
+      "name": "Extra-terrestrial Intelligence",
+      "rating": 1300,
+      "verdict": "COMPILATION_ERROR",
+      "time": "2026-12-09T13:16:46+00:00",
+      "url": "https://codeforces.com/contest/36/problem/A"
+    },
     {
       "contestId": 2282,
       "index": "A",
@@ -3498,24 +3530,6 @@
       "verdict": "OK",
       "time": "2026-12-08T00:23:55+00:00",
       "url": "https://codeforces.com/contest/2294/problem/A"
-    },
-    {
-      "contestId": 2294,
-      "index": "A",
-      "name": "Domino String",
-      "rating": null,
-      "verdict": "COMPILATION_ERROR",
-      "time": "2026-12-08T00:23:27+00:00",
-      "url": "https://codeforces.com/contest/2294/problem/A"
-    },
-    {
-      "contestId": 2286,
-      "index": "G",
-      "name": "Cover it!",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-07T06:16:32+00:00",
-      "url": "https://codeforces.com/contest/2286/problem/G"
     }
   ],
   "cf_rating_history": [
@@ -3789,6 +3803,14 @@
       "url": "https://atcoder.jp/contests/abc489",
       "start": "2026-12-20T12:00:00Z",
       "duration": 6000,
+      "color": "#a882ff"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "",
+      "url": "https://atcoder.jp/contests/ahc076",
+      "start": "2026-12-26T06:00:00Z",
+      "duration": 14400,
       "color": "#a882ff"
     },
     {
