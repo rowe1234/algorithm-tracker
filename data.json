@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 02:01:50 UTC",
+  "updated_at": "2026-12-11 06:03:38 UTC",
   "total_ac": 721,
   "cf_info": {
     "rating": 1451,
@@ -3857,6 +3857,14 @@
       "url": "https://atcoder.jp/contests/abc491",
       "start": "2027-01-02T12:00:00Z",
       "duration": 6000,
+      "color": "#a882ff"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "",
+      "url": "https://atcoder.jp/contests/arc235",
+      "start": "2027-01-10T12:00:00Z",
+      "duration": 7200,
       "color": "#a882ff"
     },
     {
