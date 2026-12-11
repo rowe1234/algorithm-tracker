@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10 08:18:47 UTC",
-  "total_ac": 720,
+  "updated_at": "2026-12-11 02:01:50 UTC",
+  "total_ac": 721,
   "cf_info": {
     "rating": 1451,
     "maxRating": 1495,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 378,
+    "Codeforces": 379,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,6 +24,20 @@
     "Nowcoder": true
   },
   "daily_stats": {
+    "2026-12-10": {
+      "count": 1,
+      "max_rating": 1000,
+      "ratings": [
+        1000
+      ],
+      "problems": [
+        {
+          "rating": 1000,
+          "url": "https://codeforces.com/contest/798/problem/A",
+          "name": "Mike and palindrome"
+        }
+      ]
+    },
     "2026-12-09": {
       "count": 1,
       "max_rating": 1300,
@@ -3432,7 +3446,7 @@
     }
   },
   "rating_dist": {
-    "<1200": 175,
+    "<1200": 176,
     "1200-1399": 61,
     "1400-1599": 59,
     "1600-1899": 35,
@@ -3441,6 +3455,15 @@
     "Unrated": 33
   },
   "recent_submissions": [
+    {
+      "contestId": 798,
+      "index": "A",
+      "name": "Mike and palindrome",
+      "rating": 1000,
+      "verdict": "OK",
+      "time": "2026-12-10T15:09:45+00:00",
+      "url": "https://codeforces.com/contest/798/problem/A"
+    },
     {
       "contestId": 36,
       "index": "A",
@@ -3521,15 +3544,6 @@
       "verdict": "TIME_LIMIT_EXCEEDED",
       "time": "2026-12-08T00:32:43+00:00",
       "url": "https://codeforces.com/contest/2294/problem/B"
-    },
-    {
-      "contestId": 2294,
-      "index": "A",
-      "name": "Domino String",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-08T00:23:55+00:00",
-      "url": "https://codeforces.com/contest/2294/problem/A"
     }
   ],
   "cf_rating_history": [
@@ -3756,6 +3770,14 @@
       "start": "2026-12-11T14:35:00Z",
       "duration": 8100,
       "color": "#00d4ff"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "",
+      "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
+      "start": "2026-12-12T01:30:00Z",
+      "duration": 21600,
+      "color": "#a882ff"
     },
     {
       "platform": "AtCoder",
