@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11 06:03:38 UTC",
-  "total_ac": 721,
+  "updated_at": "2026-12-11 18:13:16 UTC",
+  "total_ac": 728,
   "cf_info": {
     "rating": 1451,
     "maxRating": 1495,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 379,
+    "Codeforces": 386,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,6 +24,57 @@
     "Nowcoder": true
   },
   "daily_stats": {
+    "2026-12-12": {
+      "count": 1,
+      "max_rating": 0,
+      "ratings": [],
+      "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2295/problem/F",
+          "name": "Monkey Jumps"
+        }
+      ]
+    },
+    "2026-12-11": {
+      "count": 6,
+      "max_rating": 1500,
+      "ratings": [
+        1500
+      ],
+      "problems": [
+        {
+          "rating": 1500,
+          "url": "https://codeforces.com/contest/1516/problem/B",
+          "name": "AGAGA XOOORRR"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2295/problem/E",
+          "name": "Division Path"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2295/problem/D",
+          "name": "Big Jumps"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2295/problem/C",
+          "name": "Tedious Problem"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2295/problem/B",
+          "name": "Banana Boxes"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2295/problem/A",
+          "name": "Keys and Lockers"
+        }
+      ]
+    },
     "2026-12-10": {
       "count": 1,
       "max_rating": 1000,
@@ -3448,102 +3499,102 @@
   "rating_dist": {
     "<1200": 176,
     "1200-1399": 61,
-    "1400-1599": 59,
+    "1400-1599": 60,
     "1600-1899": 35,
     "1900-2099": 6,
     ">=2100": 9,
-    "Unrated": 33
+    "Unrated": 39
   },
   "recent_submissions": [
     {
-      "contestId": 798,
-      "index": "A",
-      "name": "Mike and palindrome",
-      "rating": 1000,
-      "verdict": "OK",
-      "time": "2026-12-10T15:09:45+00:00",
-      "url": "https://codeforces.com/contest/798/problem/A"
-    },
-    {
-      "contestId": 36,
-      "index": "A",
-      "name": "Extra-terrestrial Intelligence",
-      "rating": 1300,
-      "verdict": "OK",
-      "time": "2026-12-09T13:18:48+00:00",
-      "url": "https://codeforces.com/contest/36/problem/A"
-    },
-    {
-      "contestId": 36,
-      "index": "A",
-      "name": "Extra-terrestrial Intelligence",
-      "rating": 1300,
-      "verdict": "COMPILATION_ERROR",
-      "time": "2026-12-09T13:16:46+00:00",
-      "url": "https://codeforces.com/contest/36/problem/A"
-    },
-    {
-      "contestId": 2282,
-      "index": "A",
-      "name": "Nearest Exit",
+      "contestId": 2295,
+      "index": "F",
+      "name": "Monkey Jumps",
       "rating": null,
       "verdict": "OK",
-      "time": "2026-12-08T14:38:33+00:00",
-      "url": "https://codeforces.com/contest/2282/problem/A"
+      "time": "2026-12-11T16:29:41+00:00",
+      "url": "https://codeforces.com/contest/2295/problem/F"
     },
     {
-      "contestId": 2294,
+      "contestId": 2295,
+      "index": "E",
+      "name": "Division Path",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-11T15:57:27+00:00",
+      "url": "https://codeforces.com/contest/2295/problem/E"
+    },
+    {
+      "contestId": 2295,
       "index": "D",
-      "name": "Drama",
+      "name": "Big Jumps",
       "rating": null,
       "verdict": "OK",
-      "time": "2026-12-08T01:37:19+00:00",
-      "url": "https://codeforces.com/contest/2294/problem/D"
+      "time": "2026-12-11T15:35:15+00:00",
+      "url": "https://codeforces.com/contest/2295/problem/D"
     },
     {
-      "contestId": 2294,
-      "index": "D",
-      "name": "Drama",
-      "rating": null,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-12-08T01:28:37+00:00",
-      "url": "https://codeforces.com/contest/2294/problem/D"
-    },
-    {
-      "contestId": 2294,
-      "index": "D",
-      "name": "Drama",
-      "rating": null,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-12-08T01:24:12+00:00",
-      "url": "https://codeforces.com/contest/2294/problem/D"
-    },
-    {
-      "contestId": 2294,
+      "contestId": 2295,
       "index": "C",
-      "name": "Double Split Experiment",
+      "name": "Tedious Problem",
       "rating": null,
       "verdict": "OK",
-      "time": "2026-12-08T01:00:42+00:00",
-      "url": "https://codeforces.com/contest/2294/problem/C"
+      "time": "2026-12-11T15:18:36+00:00",
+      "url": "https://codeforces.com/contest/2295/problem/C"
     },
     {
-      "contestId": 2294,
+      "contestId": 2295,
       "index": "B",
-      "name": "Koshary II",
+      "name": "Banana Boxes",
       "rating": null,
       "verdict": "OK",
-      "time": "2026-12-08T00:33:51+00:00",
-      "url": "https://codeforces.com/contest/2294/problem/B"
+      "time": "2026-12-11T15:02:41+00:00",
+      "url": "https://codeforces.com/contest/2295/problem/B"
     },
     {
-      "contestId": 2294,
+      "contestId": 2295,
       "index": "B",
-      "name": "Koshary II",
+      "name": "Banana Boxes",
       "rating": null,
-      "verdict": "TIME_LIMIT_EXCEEDED",
-      "time": "2026-12-08T00:32:43+00:00",
-      "url": "https://codeforces.com/contest/2294/problem/B"
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-11T15:01:15+00:00",
+      "url": "https://codeforces.com/contest/2295/problem/B"
+    },
+    {
+      "contestId": 2295,
+      "index": "A",
+      "name": "Keys and Lockers",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-11T14:55:13+00:00",
+      "url": "https://codeforces.com/contest/2295/problem/A"
+    },
+    {
+      "contestId": 2295,
+      "index": "A",
+      "name": "Keys and Lockers",
+      "rating": null,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-11T14:53:06+00:00",
+      "url": "https://codeforces.com/contest/2295/problem/A"
+    },
+    {
+      "contestId": 2295,
+      "index": "A",
+      "name": "Keys and Lockers",
+      "rating": null,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-11T14:49:05+00:00",
+      "url": "https://codeforces.com/contest/2295/problem/A"
+    },
+    {
+      "contestId": 1516,
+      "index": "B",
+      "name": "AGAGA XOOORRR",
+      "rating": 1500,
+      "verdict": "OK",
+      "time": "2026-12-11T11:21:51+00:00",
+      "url": "https://codeforces.com/contest/1516/problem/B"
     }
   ],
   "cf_rating_history": [
@@ -3763,14 +3814,6 @@
     "Unrated": 5
   },
   "upcoming_contests": [
-    {
-      "platform": "Codeforces",
-      "name": "",
-      "url": "https://codeforces.com/contest/2295",
-      "start": "2026-12-11T14:35:00Z",
-      "duration": 8100,
-      "color": "#00d4ff"
-    },
     {
       "platform": "AtCoder",
       "name": "",
