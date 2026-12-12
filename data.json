@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11 18:13:16 UTC",
+  "updated_at": "2026-12-12 09:43:25 UTC",
   "total_ac": 728,
   "cf_info": {
-    "rating": 1451,
-    "maxRating": 1495,
+    "rating": 1534,
+    "maxRating": 1534,
     "rank": "specialist",
     "avatar": "https://userpic.codeforces.org/5395057/avatar/1decc048b4e55985.jpg"
   },
@@ -3765,6 +3765,14 @@
       "oldRating": 1481,
       "newRating": 1451,
       "time": "2026-10-24T13:20:00+00:00"
+    },
+    {
+      "contestId": 2295,
+      "name": "Codeforces Round 1140 (Div. 3)",
+      "rank": 407,
+      "oldRating": 1451,
+      "newRating": 1534,
+      "time": "2026-12-11T17:00:00+00:00"
     }
   ],
   "atcoder_daily_stats": {
@@ -3814,14 +3822,6 @@
     "Unrated": 5
   },
   "upcoming_contests": [
-    {
-      "platform": "AtCoder",
-      "name": "",
-      "url": "https://atcoder.jp/contests/future-contest-2027-final-open",
-      "start": "2026-12-12T01:30:00Z",
-      "duration": 21600,
-      "color": "#a882ff"
-    },
     {
       "platform": "AtCoder",
       "name": "",
