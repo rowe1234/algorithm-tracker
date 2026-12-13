@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 09:43:25 UTC",
+  "updated_at": "2026-12-13 01:36:54 UTC",
   "total_ac": 728,
   "cf_info": {
     "rating": 1534,
@@ -3822,14 +3822,6 @@
     "Unrated": 5
   },
   "upcoming_contests": [
-    {
-      "platform": "AtCoder",
-      "name": "",
-      "url": "https://atcoder.jp/contests/abc488",
-      "start": "2026-12-12T12:00:00Z",
-      "duration": 6000,
-      "color": "#a882ff"
-    },
     {
       "platform": "Codeforces",
       "name": "",
