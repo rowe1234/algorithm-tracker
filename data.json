@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14 05:41:27 UTC",
-  "total_ac": 730,
+  "updated_at": "2026-12-14 23:31:26 UTC",
+  "total_ac": 735,
   "cf_info": {
     "rating": 1534,
     "maxRating": 1534,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 388,
+    "Codeforces": 393,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,6 +24,47 @@
     "Nowcoder": true
   },
   "daily_stats": {
+    "2026-12-15": {
+      "count": 1,
+      "max_rating": 0,
+      "ratings": [],
+      "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2293/problem/D",
+          "name": "Weight of All Permutations"
+        }
+      ]
+    },
+    "2026-12-14": {
+      "count": 4,
+      "max_rating": 800,
+      "ratings": [
+        800
+      ],
+      "problems": [
+        {
+          "rating": 800,
+          "url": "https://codeforces.com/contest/2233/problem/A",
+          "name": "AI Project Development"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2293/problem/C",
+          "name": "Suitable Pairs"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2293/problem/B",
+          "name": "Divisibility and XOR"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2293/problem/A",
+          "name": "Sticky Key"
+        }
+      ]
+    },
     "2026-12-13": {
       "count": 2,
       "max_rating": 1800,
@@ -3516,15 +3557,69 @@
     }
   },
   "rating_dist": {
-    "<1200": 176,
+    "<1200": 177,
     "1200-1399": 61,
     "1400-1599": 60,
     "1600-1899": 36,
     "1900-2099": 6,
     ">=2100": 9,
-    "Unrated": 40
+    "Unrated": 44
   },
   "recent_submissions": [
+    {
+      "contestId": 2293,
+      "index": "D",
+      "name": "Weight of All Permutations",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-14T16:07:37+00:00",
+      "url": "https://codeforces.com/contest/2293/problem/D"
+    },
+    {
+      "contestId": 2293,
+      "index": "C",
+      "name": "Suitable Pairs",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-14T15:17:06+00:00",
+      "url": "https://codeforces.com/contest/2293/problem/C"
+    },
+    {
+      "contestId": 2293,
+      "index": "B",
+      "name": "Divisibility and XOR",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-14T14:53:53+00:00",
+      "url": "https://codeforces.com/contest/2293/problem/B"
+    },
+    {
+      "contestId": 2293,
+      "index": "A",
+      "name": "Sticky Key",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-14T14:40:28+00:00",
+      "url": "https://codeforces.com/contest/2293/problem/A"
+    },
+    {
+      "contestId": 2293,
+      "index": "A",
+      "name": "Sticky Key",
+      "rating": null,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-14T14:38:56+00:00",
+      "url": "https://codeforces.com/contest/2293/problem/A"
+    },
+    {
+      "contestId": 2233,
+      "index": "A",
+      "name": "AI Project Development",
+      "rating": 800,
+      "verdict": "OK",
+      "time": "2026-12-14T13:59:59+00:00",
+      "url": "https://codeforces.com/contest/2233/problem/A"
+    },
     {
       "contestId": 2279,
       "index": "C",
@@ -3560,60 +3655,6 @@
       "verdict": "OK",
       "time": "2026-12-11T15:57:27+00:00",
       "url": "https://codeforces.com/contest/2295/problem/E"
-    },
-    {
-      "contestId": 2295,
-      "index": "D",
-      "name": "Big Jumps",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-11T15:35:15+00:00",
-      "url": "https://codeforces.com/contest/2295/problem/D"
-    },
-    {
-      "contestId": 2295,
-      "index": "C",
-      "name": "Tedious Problem",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-11T15:18:36+00:00",
-      "url": "https://codeforces.com/contest/2295/problem/C"
-    },
-    {
-      "contestId": 2295,
-      "index": "B",
-      "name": "Banana Boxes",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-11T15:02:41+00:00",
-      "url": "https://codeforces.com/contest/2295/problem/B"
-    },
-    {
-      "contestId": 2295,
-      "index": "B",
-      "name": "Banana Boxes",
-      "rating": null,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-12-11T15:01:15+00:00",
-      "url": "https://codeforces.com/contest/2295/problem/B"
-    },
-    {
-      "contestId": 2295,
-      "index": "A",
-      "name": "Keys and Lockers",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-11T14:55:13+00:00",
-      "url": "https://codeforces.com/contest/2295/problem/A"
-    },
-    {
-      "contestId": 2295,
-      "index": "A",
-      "name": "Keys and Lockers",
-      "rating": null,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-12-11T14:53:06+00:00",
-      "url": "https://codeforces.com/contest/2295/problem/A"
     }
   ],
   "cf_rating_history": [
@@ -3844,17 +3885,17 @@
     {
       "platform": "Codeforces",
       "name": "",
-      "url": "https://codeforces.com/contest/2293",
-      "start": "2026-12-14T14:35:00Z",
+      "url": "https://codeforces.com/contest/2297",
+      "start": "2026-12-15T14:35:00Z",
       "duration": 7200,
       "color": "#00d4ff"
     },
     {
       "platform": "Codeforces",
       "name": "",
-      "url": "https://codeforces.com/contest/2297",
-      "start": "2026-12-15T14:35:00Z",
-      "duration": 7200,
+      "url": "https://codeforces.com/contest/2299",
+      "start": "2026-12-20T09:05:00Z",
+      "duration": 18000,
       "color": "#00d4ff"
     },
     {
