@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 23:31:26 UTC",
+  "updated_at": "2026-12-15 17:03:46 UTC",
   "total_ac": 735,
   "cf_info": {
     "rating": 1534,
@@ -3885,14 +3885,6 @@
     {
       "platform": "Codeforces",
       "name": "",
-      "url": "https://codeforces.com/contest/2297",
-      "start": "2026-12-15T14:35:00Z",
-      "duration": 7200,
-      "color": "#00d4ff"
-    },
-    {
-      "platform": "Codeforces",
-      "name": "",
       "url": "https://codeforces.com/contest/2299",
       "start": "2026-12-20T09:05:00Z",
       "duration": 18000,
@@ -3909,9 +3901,25 @@
     {
       "platform": "Codeforces",
       "name": "",
-      "url": "https://codeforces.com/contest/2298",
+      "url": "https://codeforces.com/contest/2302",
       "start": "2026-12-22T14:35:00Z",
-      "duration": 8100,
+      "duration": 10800,
+      "color": "#00d4ff"
+    },
+    {
+      "platform": "Codeforces",
+      "name": "",
+      "url": "https://codeforces.com/contest/2303",
+      "start": "2026-12-22T14:35:00Z",
+      "duration": 10800,
+      "color": "#00d4ff"
+    },
+    {
+      "platform": "Codeforces",
+      "name": "",
+      "url": "https://codeforces.com/contest/2304",
+      "start": "2026-12-22T14:35:00Z",
+      "duration": 10800,
       "color": "#00d4ff"
     },
     {
@@ -3931,6 +3939,14 @@
       "color": "#a882ff"
     },
     {
+      "platform": "Codeforces",
+      "name": "",
+      "url": "https://codeforces.com/contest/2300",
+      "start": "2026-12-26T14:35:00Z",
+      "duration": 7200,
+      "color": "#00d4ff"
+    },
+    {
       "platform": "AtCoder",
       "name": "",
       "url": "https://atcoder.jp/contests/agc081",
@@ -3939,10 +3955,26 @@
       "color": "#a882ff"
     },
     {
+      "platform": "Codeforces",
+      "name": "",
+      "url": "https://codeforces.com/contest/2301",
+      "start": "2026-12-29T14:35:00Z",
+      "duration": 10800,
+      "color": "#00d4ff"
+    },
+    {
       "platform": "AtCoder",
       "name": "",
       "url": "https://atcoder.jp/contests/abc491",
       "start": "2027-01-02T12:00:00Z",
+      "duration": 6000,
+      "color": "#a882ff"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "",
+      "url": "https://atcoder.jp/contests/abc492",
+      "start": "2027-01-09T12:00:00Z",
       "duration": 6000,
       "color": "#a882ff"
     },
