@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 17:03:46 UTC",
+  "updated_at": "2026-12-16 08:04:18 UTC",
   "total_ac": 735,
   "cf_info": {
-    "rating": 1534,
-    "maxRating": 1534,
+    "rating": 1581,
+    "maxRating": 1581,
     "rank": "specialist",
     "avatar": "https://userpic.codeforces.org/5395057/avatar/1decc048b4e55985.jpg"
   },
@@ -3833,6 +3833,14 @@
       "oldRating": 1451,
       "newRating": 1534,
       "time": "2026-12-11T17:00:00+00:00"
+    },
+    {
+      "contestId": 2293,
+      "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
+      "rank": 918,
+      "oldRating": 1534,
+      "newRating": 1581,
+      "time": "2026-12-14T16:35:00+00:00"
     }
   ],
   "atcoder_daily_stats": {
@@ -3920,6 +3928,14 @@
       "url": "https://codeforces.com/contest/2304",
       "start": "2026-12-22T14:35:00Z",
       "duration": 10800,
+      "color": "#00d4ff"
+    },
+    {
+      "platform": "Codeforces",
+      "name": "",
+      "url": "https://codeforces.com/contest/2305",
+      "start": "2026-12-24T14:35:00Z",
+      "duration": 9000,
       "color": "#00d4ff"
     },
     {
