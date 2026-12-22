@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 15:00:25 UTC",
-  "total_ac": 738,
+  "updated_at": "2026-12-22 20:51:50 UTC",
+  "total_ac": 743,
   "cf_info": {
-    "rating": 1581,
-    "maxRating": 1581,
+    "rating": 1591,
+    "maxRating": 1591,
     "rank": "specialist",
     "avatar": "https://userpic.codeforces.org/5395057/avatar/1decc048b4e55985.jpg"
   },
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 396,
+    "Codeforces": 401,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,11 +24,43 @@
     "Nowcoder": true
   },
   "daily_stats": {
-    "2026-12-22": {
+    "2026-12-23": {
       "count": 1,
       "max_rating": 0,
       "ratings": [],
       "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2304/problem/F1",
+          "name": "Monkey on Trees (Easy Version)"
+        }
+      ]
+    },
+    "2026-12-22": {
+      "count": 5,
+      "max_rating": 0,
+      "ratings": [],
+      "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2304/problem/E",
+          "name": "One-Step Shuffle"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2304/problem/D",
+          "name": "Ooowl"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2304/problem/C",
+          "name": "Minimum Difference"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2304/problem/B",
+          "name": "The Last Piece"
+        },
         {
           "rating": null,
           "url": "https://codeforces.com/contest/2304/problem/A",
@@ -3601,15 +3633,60 @@
     "1600-1899": 36,
     "1900-2099": 6,
     ">=2100": 9,
-    "Unrated": 46
+    "Unrated": 51
   },
   "recent_submissions": [
+    {
+      "contestId": 2304,
+      "index": "F1",
+      "name": "Monkey on Trees (Easy Version)",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-22T16:36:34+00:00",
+      "url": "https://codeforces.com/contest/2304/problem/F1"
+    },
+    {
+      "contestId": 2304,
+      "index": "E",
+      "name": "One-Step Shuffle",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-22T15:52:12+00:00",
+      "url": "https://codeforces.com/contest/2304/problem/E"
+    },
+    {
+      "contestId": 2304,
+      "index": "D",
+      "name": "Ooowl",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-22T15:28:22+00:00",
+      "url": "https://codeforces.com/contest/2304/problem/D"
+    },
+    {
+      "contestId": 2304,
+      "index": "C",
+      "name": "Minimum Difference",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-22T15:13:56+00:00",
+      "url": "https://codeforces.com/contest/2304/problem/C"
+    },
+    {
+      "contestId": 2304,
+      "index": "C",
+      "name": "Minimum Difference",
+      "rating": null,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-22T15:11:23+00:00",
+      "url": "https://codeforces.com/contest/2304/problem/C"
+    },
     {
       "contestId": 2304,
       "index": "B",
       "name": "The Last Piece",
       "rating": null,
-      "verdict": "TESTING",
+      "verdict": "OK",
       "time": "2026-12-22T15:00:15+00:00",
       "url": "https://codeforces.com/contest/2304/problem/B"
     },
@@ -3648,51 +3725,6 @@
       "verdict": "OK",
       "time": "2026-12-14T16:07:37+00:00",
       "url": "https://codeforces.com/contest/2293/problem/D"
-    },
-    {
-      "contestId": 2293,
-      "index": "C",
-      "name": "Suitable Pairs",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-14T15:17:06+00:00",
-      "url": "https://codeforces.com/contest/2293/problem/C"
-    },
-    {
-      "contestId": 2293,
-      "index": "B",
-      "name": "Divisibility and XOR",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-14T14:53:53+00:00",
-      "url": "https://codeforces.com/contest/2293/problem/B"
-    },
-    {
-      "contestId": 2293,
-      "index": "A",
-      "name": "Sticky Key",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-14T14:40:28+00:00",
-      "url": "https://codeforces.com/contest/2293/problem/A"
-    },
-    {
-      "contestId": 2293,
-      "index": "A",
-      "name": "Sticky Key",
-      "rating": null,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-12-14T14:38:56+00:00",
-      "url": "https://codeforces.com/contest/2293/problem/A"
-    },
-    {
-      "contestId": 2233,
-      "index": "A",
-      "name": "AI Project Development",
-      "rating": 800,
-      "verdict": "OK",
-      "time": "2026-12-14T13:59:59+00:00",
-      "url": "https://codeforces.com/contest/2233/problem/A"
     }
   ],
   "cf_rating_history": [
@@ -3879,6 +3911,14 @@
       "oldRating": 1534,
       "newRating": 1581,
       "time": "2026-12-14T16:35:00+00:00"
+    },
+    {
+      "contestId": 2304,
+      "name": "Codeforces Round 1142 (Div. 3)",
+      "rank": 969,
+      "oldRating": 1581,
+      "newRating": 1591,
+      "time": "2026-12-22T17:35:00+00:00"
     }
   ],
   "atcoder_daily_stats": {
