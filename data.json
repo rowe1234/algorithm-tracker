@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24 16:31:49 UTC",
-  "total_ac": 748,
+  "updated_at": "2026-12-24 21:36:08 UTC",
+  "total_ac": 749,
   "cf_info": {
     "rating": 1591,
     "maxRating": 1591,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 406,
+    "Codeforces": 407,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -25,10 +25,15 @@
   },
   "daily_stats": {
     "2026-12-25": {
-      "count": 1,
+      "count": 2,
       "max_rating": 0,
       "ratings": [],
       "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2305/problem/F",
+          "name": "Tour Guides"
+        },
         {
           "rating": null,
           "url": "https://codeforces.com/contest/2305/problem/E",
@@ -3672,9 +3677,18 @@
     "1600-1899": 36,
     "1900-2099": 6,
     ">=2100": 9,
-    "Unrated": 56
+    "Unrated": 57
   },
   "recent_submissions": [
+    {
+      "contestId": 2305,
+      "index": "F",
+      "name": "Tour Guides",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-24T16:35:30+00:00",
+      "url": "https://codeforces.com/contest/2305/problem/F"
+    },
     {
       "contestId": 2305,
       "index": "E",
@@ -3755,15 +3769,6 @@
       "verdict": "OK",
       "time": "2026-12-22T15:28:22+00:00",
       "url": "https://codeforces.com/contest/2304/problem/D"
-    },
-    {
-      "contestId": 2304,
-      "index": "C",
-      "name": "Minimum Difference",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-22T15:13:56+00:00",
-      "url": "https://codeforces.com/contest/2304/problem/C"
     }
   ],
   "cf_rating_history": [
