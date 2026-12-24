@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24 08:53:52 UTC",
-  "total_ac": 743,
+  "updated_at": "2026-12-24 16:31:49 UTC",
+  "total_ac": 748,
   "cf_info": {
     "rating": 1591,
     "maxRating": 1591,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 401,
+    "Codeforces": 406,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,6 +24,45 @@
     "Nowcoder": true
   },
   "daily_stats": {
+    "2026-12-25": {
+      "count": 1,
+      "max_rating": 0,
+      "ratings": [],
+      "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2305/problem/E",
+          "name": "No Trace"
+        }
+      ]
+    },
+    "2026-12-24": {
+      "count": 4,
+      "max_rating": 0,
+      "ratings": [],
+      "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2305/problem/D",
+          "name": "Separate Lily Pads"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2305/problem/C",
+          "name": "Who Clapped?"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2305/problem/B",
+          "name": "Stable Wall"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2305/problem/A",
+          "name": "Quiet-Hour Alarm"
+        }
+      ]
+    },
     "2026-12-23": {
       "count": 1,
       "max_rating": 0,
@@ -3633,9 +3672,63 @@
     "1600-1899": 36,
     "1900-2099": 6,
     ">=2100": 9,
-    "Unrated": 51
+    "Unrated": 56
   },
   "recent_submissions": [
+    {
+      "contestId": 2305,
+      "index": "E",
+      "name": "No Trace",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-24T16:13:54+00:00",
+      "url": "https://codeforces.com/contest/2305/problem/E"
+    },
+    {
+      "contestId": 2305,
+      "index": "D",
+      "name": "Separate Lily Pads",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-24T15:41:35+00:00",
+      "url": "https://codeforces.com/contest/2305/problem/D"
+    },
+    {
+      "contestId": 2305,
+      "index": "C",
+      "name": "Who Clapped?",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-24T15:23:47+00:00",
+      "url": "https://codeforces.com/contest/2305/problem/C"
+    },
+    {
+      "contestId": 2305,
+      "index": "B",
+      "name": "Stable Wall",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-24T15:07:50+00:00",
+      "url": "https://codeforces.com/contest/2305/problem/B"
+    },
+    {
+      "contestId": 2305,
+      "index": "A",
+      "name": "Quiet-Hour Alarm",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-24T14:52:04+00:00",
+      "url": "https://codeforces.com/contest/2305/problem/A"
+    },
+    {
+      "contestId": 2305,
+      "index": "A",
+      "name": "Quiet-Hour Alarm",
+      "rating": null,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-24T14:50:59+00:00",
+      "url": "https://codeforces.com/contest/2305/problem/A"
+    },
     {
       "contestId": 2304,
       "index": "F1",
@@ -3671,60 +3764,6 @@
       "verdict": "OK",
       "time": "2026-12-22T15:13:56+00:00",
       "url": "https://codeforces.com/contest/2304/problem/C"
-    },
-    {
-      "contestId": 2304,
-      "index": "C",
-      "name": "Minimum Difference",
-      "rating": null,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-12-22T15:11:23+00:00",
-      "url": "https://codeforces.com/contest/2304/problem/C"
-    },
-    {
-      "contestId": 2304,
-      "index": "B",
-      "name": "The Last Piece",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-22T15:00:15+00:00",
-      "url": "https://codeforces.com/contest/2304/problem/B"
-    },
-    {
-      "contestId": 2304,
-      "index": "A",
-      "name": "Tired Knights",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-22T14:47:06+00:00",
-      "url": "https://codeforces.com/contest/2304/problem/A"
-    },
-    {
-      "contestId": 1162,
-      "index": "B",
-      "name": "Double Matrix",
-      "rating": 1400,
-      "verdict": "OK",
-      "time": "2026-12-21T05:38:28+00:00",
-      "url": "https://codeforces.com/contest/1162/problem/B"
-    },
-    {
-      "contestId": 2296,
-      "index": "D",
-      "name": "DevOps Best Practices 2",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-18T12:24:49+00:00",
-      "url": "https://codeforces.com/contest/2296/problem/D"
-    },
-    {
-      "contestId": 2293,
-      "index": "D",
-      "name": "Weight of All Permutations",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-14T16:07:37+00:00",
-      "url": "https://codeforces.com/contest/2293/problem/D"
     }
   ],
   "cf_rating_history": [
@@ -3968,14 +4007,6 @@
     "Unrated": 5
   },
   "upcoming_contests": [
-    {
-      "platform": "Codeforces",
-      "name": "",
-      "url": "https://codeforces.com/contest/2305",
-      "start": "2026-12-24T14:35:00Z",
-      "duration": 9000,
-      "color": "#00d4ff"
-    },
     {
       "platform": "AtCoder",
       "name": "",
