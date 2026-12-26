@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 15:18:32 UTC",
-  "total_ac": 749,
+  "updated_at": "2026-12-26 19:43:56 UTC",
+  "total_ac": 750,
   "cf_info": {
     "rating": 1610,
     "maxRating": 1610,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 407,
+    "Codeforces": 408,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,6 +24,18 @@
     "Nowcoder": true
   },
   "daily_stats": {
+    "2026-12-27": {
+      "count": 1,
+      "max_rating": 0,
+      "ratings": [],
+      "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2300/problem/C",
+          "name": "Between Neighbors"
+        }
+      ]
+    },
     "2026-12-25": {
       "count": 2,
       "max_rating": 0,
@@ -3677,9 +3689,18 @@
     "1600-1899": 36,
     "1900-2099": 6,
     ">=2100": 9,
-    "Unrated": 57
+    "Unrated": 58
   },
   "recent_submissions": [
+    {
+      "contestId": 2300,
+      "index": "C",
+      "name": "Between Neighbors",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-26T17:44:11+00:00",
+      "url": "https://codeforces.com/contest/2300/problem/C"
+    },
     {
       "contestId": 2305,
       "index": "F",
@@ -3760,15 +3781,6 @@
       "verdict": "OK",
       "time": "2026-12-22T15:52:12+00:00",
       "url": "https://codeforces.com/contest/2304/problem/E"
-    },
-    {
-      "contestId": 2304,
-      "index": "D",
-      "name": "Ooowl",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-22T15:28:22+00:00",
-      "url": "https://codeforces.com/contest/2304/problem/D"
     }
   ],
   "cf_rating_history": [
