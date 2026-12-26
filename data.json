@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 08:40:32 UTC",
+  "updated_at": "2026-12-26 15:18:32 UTC",
   "total_ac": 749,
   "cf_info": {
     "rating": 1610,
@@ -4020,22 +4020,6 @@
     "Unrated": 5
   },
   "upcoming_contests": [
-    {
-      "platform": "AtCoder",
-      "name": "",
-      "url": "https://atcoder.jp/contests/abc490",
-      "start": "2026-12-26T12:00:00Z",
-      "duration": 6000,
-      "color": "#a882ff"
-    },
-    {
-      "platform": "Codeforces",
-      "name": "",
-      "url": "https://codeforces.com/contest/2300",
-      "start": "2026-12-26T14:35:00Z",
-      "duration": 7200,
-      "color": "#00d4ff"
-    },
     {
       "platform": "AtCoder",
       "name": "",
