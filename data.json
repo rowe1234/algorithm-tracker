@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 01:48:31 UTC",
+  "updated_at": "2026-12-26 08:40:32 UTC",
   "total_ac": 749,
   "cf_info": {
     "rating": 1610,
@@ -4020,14 +4020,6 @@
     "Unrated": 5
   },
   "upcoming_contests": [
-    {
-      "platform": "AtCoder",
-      "name": "",
-      "url": "https://atcoder.jp/contests/ahc076",
-      "start": "2026-12-26T06:00:00Z",
-      "duration": 14400,
-      "color": "#a882ff"
-    },
     {
       "platform": "AtCoder",
       "name": "",
