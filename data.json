@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 02:35:45 UTC",
+  "updated_at": "2026-12-27 09:28:21 UTC",
   "total_ac": 750,
   "cf_info": {
     "rating": 1610,
@@ -25,10 +25,23 @@
   },
   "daily_stats": {
     "2026-12-27": {
-      "count": 1,
-      "max_rating": 0,
-      "ratings": [],
+      "count": 3,
+      "max_rating": 1000,
+      "ratings": [
+        1000,
+        800
+      ],
       "problems": [
+        {
+          "rating": 800,
+          "url": "https://codeforces.com/contest/2188/problem/A",
+          "name": "Divisible Permutation"
+        },
+        {
+          "rating": 1000,
+          "url": "https://codeforces.com/contest/2188/problem/B",
+          "name": "Seats"
+        },
         {
           "rating": null,
           "url": "https://codeforces.com/contest/2300/problem/C",
@@ -3625,34 +3638,6 @@
         }
       ]
     },
-    "2026-01-30": {
-      "count": 1,
-      "max_rating": 1000,
-      "ratings": [
-        1000
-      ],
-      "problems": [
-        {
-          "rating": 1000,
-          "url": "https://codeforces.com/contest/2188/problem/B",
-          "name": "Seats"
-        }
-      ]
-    },
-    "2026-01-29": {
-      "count": 1,
-      "max_rating": 800,
-      "ratings": [
-        800
-      ],
-      "problems": [
-        {
-          "rating": 800,
-          "url": "https://codeforces.com/contest/2188/problem/A",
-          "name": "Divisible Permutation"
-        }
-      ]
-    },
     "2026-01-26": {
       "count": 1,
       "max_rating": 800,
@@ -3692,6 +3677,42 @@
     "Unrated": 58
   },
   "recent_submissions": [
+    {
+      "contestId": 2188,
+      "index": "B",
+      "name": "Seats",
+      "rating": 1000,
+      "verdict": "OK",
+      "time": "2026-12-27T09:20:21+00:00",
+      "url": "https://codeforces.com/contest/2188/problem/B"
+    },
+    {
+      "contestId": 2188,
+      "index": "B",
+      "name": "Seats",
+      "rating": 1000,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-27T09:17:37+00:00",
+      "url": "https://codeforces.com/contest/2188/problem/B"
+    },
+    {
+      "contestId": 2188,
+      "index": "A",
+      "name": "Divisible Permutation",
+      "rating": 800,
+      "verdict": "OK",
+      "time": "2026-12-27T08:54:04+00:00",
+      "url": "https://codeforces.com/contest/2188/problem/A"
+    },
+    {
+      "contestId": 2188,
+      "index": "A",
+      "name": "Divisible Permutation",
+      "rating": 800,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-27T08:46:51+00:00",
+      "url": "https://codeforces.com/contest/2188/problem/A"
+    },
     {
       "contestId": 2300,
       "index": "C",
@@ -3745,42 +3766,6 @@
       "verdict": "OK",
       "time": "2026-12-24T15:07:50+00:00",
       "url": "https://codeforces.com/contest/2305/problem/B"
-    },
-    {
-      "contestId": 2305,
-      "index": "A",
-      "name": "Quiet-Hour Alarm",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-24T14:52:04+00:00",
-      "url": "https://codeforces.com/contest/2305/problem/A"
-    },
-    {
-      "contestId": 2305,
-      "index": "A",
-      "name": "Quiet-Hour Alarm",
-      "rating": null,
-      "verdict": "WRONG_ANSWER",
-      "time": "2026-12-24T14:50:59+00:00",
-      "url": "https://codeforces.com/contest/2305/problem/A"
-    },
-    {
-      "contestId": 2304,
-      "index": "F1",
-      "name": "Monkey on Trees (Easy Version)",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-22T16:36:34+00:00",
-      "url": "https://codeforces.com/contest/2304/problem/F1"
-    },
-    {
-      "contestId": 2304,
-      "index": "E",
-      "name": "One-Step Shuffle",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-22T15:52:12+00:00",
-      "url": "https://codeforces.com/contest/2304/problem/E"
     }
   ],
   "cf_rating_history": [
@@ -4071,6 +4056,14 @@
       "start": "2027-01-07T14:35:00Z",
       "duration": 7200,
       "color": "#00d4ff"
+    },
+    {
+      "platform": "AtCoder",
+      "name": "",
+      "url": "https://atcoder.jp/contests/ahc077",
+      "start": "2027-01-09T06:00:00Z",
+      "duration": 14400,
+      "color": "#a882ff"
     },
     {
       "platform": "AtCoder",
