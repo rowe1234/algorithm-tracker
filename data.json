@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 09:28:21 UTC",
-  "total_ac": 750,
+  "updated_at": "2026-12-27 16:39:06 UTC",
+  "total_ac": 751,
   "cf_info": {
     "rating": 1610,
     "maxRating": 1610,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 408,
+    "Codeforces": 409,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -25,9 +25,10 @@
   },
   "daily_stats": {
     "2026-12-27": {
-      "count": 3,
-      "max_rating": 1000,
+      "count": 4,
+      "max_rating": 1300,
       "ratings": [
+        1300,
         1000,
         800
       ],
@@ -41,6 +42,11 @@
           "rating": 1000,
           "url": "https://codeforces.com/contest/2188/problem/B",
           "name": "Seats"
+        },
+        {
+          "rating": 1300,
+          "url": "https://codeforces.com/contest/2188/problem/C",
+          "name": "Restricted Sorting"
         },
         {
           "rating": null,
@@ -3669,7 +3675,7 @@
   },
   "rating_dist": {
     "<1200": 177,
-    "1200-1399": 61,
+    "1200-1399": 62,
     "1400-1599": 61,
     "1600-1899": 36,
     "1900-2099": 6,
@@ -3677,6 +3683,24 @@
     "Unrated": 58
   },
   "recent_submissions": [
+    {
+      "contestId": 2188,
+      "index": "C",
+      "name": "Restricted Sorting",
+      "rating": 1300,
+      "verdict": "OK",
+      "time": "2026-12-27T09:54:10+00:00",
+      "url": "https://codeforces.com/contest/2188/problem/C"
+    },
+    {
+      "contestId": 2188,
+      "index": "C",
+      "name": "Restricted Sorting",
+      "rating": 1300,
+      "verdict": "WRONG_ANSWER",
+      "time": "2026-12-27T09:52:02+00:00",
+      "url": "https://codeforces.com/contest/2188/problem/C"
+    },
     {
       "contestId": 2188,
       "index": "B",
@@ -3748,24 +3772,6 @@
       "verdict": "OK",
       "time": "2026-12-24T15:41:35+00:00",
       "url": "https://codeforces.com/contest/2305/problem/D"
-    },
-    {
-      "contestId": 2305,
-      "index": "C",
-      "name": "Who Clapped?",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-24T15:23:47+00:00",
-      "url": "https://codeforces.com/contest/2305/problem/C"
-    },
-    {
-      "contestId": 2305,
-      "index": "B",
-      "name": "Stable Wall",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-24T15:07:50+00:00",
-      "url": "https://codeforces.com/contest/2305/problem/B"
     }
   ],
   "cf_rating_history": [
@@ -4017,14 +4023,6 @@
     "Unrated": 5
   },
   "upcoming_contests": [
-    {
-      "platform": "AtCoder",
-      "name": "",
-      "url": "https://atcoder.jp/contests/agc081",
-      "start": "2026-12-27T12:00:00Z",
-      "duration": 10800,
-      "color": "#a882ff"
-    },
     {
       "platform": "Codeforces",
       "name": "",
