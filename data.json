@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28 08:08:22 UTC",
-  "total_ac": 751,
+  "updated_at": "2026-12-28 19:03:02 UTC",
+  "total_ac": 753,
   "cf_info": {
     "rating": 1610,
     "maxRating": 1610,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 409,
+    "Codeforces": 411,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,6 +24,23 @@
     "Nowcoder": true
   },
   "daily_stats": {
+    "2026-12-28": {
+      "count": 2,
+      "max_rating": 0,
+      "ratings": [],
+      "problems": [
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2300/problem/B",
+          "name": "Fish Love Bottle"
+        },
+        {
+          "rating": null,
+          "url": "https://codeforces.com/contest/2300/problem/A",
+          "name": "Blue Candies Only"
+        }
+      ]
+    },
     "2026-12-27": {
       "count": 4,
       "max_rating": 1300,
@@ -171,11 +188,13 @@
     },
     "2026-12-15": {
       "count": 1,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1600,
+      "ratings": [
+        1600
+      ],
       "problems": [
         {
-          "rating": null,
+          "rating": 1600,
           "url": "https://codeforces.com/contest/2293/problem/D",
           "name": "Weight of All Permutations"
         }
@@ -183,30 +202,33 @@
     },
     "2026-12-14": {
       "count": 4,
-      "max_rating": 800,
+      "max_rating": 1200,
       "ratings": [
+        1200,
+        1000,
+        800,
         800
       ],
       "problems": [
+        {
+          "rating": 800,
+          "url": "https://codeforces.com/contest/2293/problem/A",
+          "name": "Sticky Key"
+        },
         {
           "rating": 800,
           "url": "https://codeforces.com/contest/2233/problem/A",
           "name": "AI Project Development"
         },
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2293/problem/C",
-          "name": "Suitable Pairs"
-        },
-        {
-          "rating": null,
+          "rating": 1000,
           "url": "https://codeforces.com/contest/2293/problem/B",
           "name": "Divisibility and XOR"
         },
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2293/problem/A",
-          "name": "Sticky Key"
+          "rating": 1200,
+          "url": "https://codeforces.com/contest/2293/problem/C",
+          "name": "Suitable Pairs"
         }
       ]
     },
@@ -310,33 +332,39 @@
     },
     "2026-12-08": {
       "count": 5,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1700,
+      "ratings": [
+        1100,
+        1700,
+        1200,
+        800,
+        800
+      ],
       "problems": [
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2282/problem/A",
-          "name": "Nearest Exit"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2294/problem/D",
-          "name": "Drama"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2294/problem/C",
-          "name": "Double Split Experiment"
-        },
-        {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2294/problem/B",
           "name": "Koshary II"
         },
         {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2294/problem/A",
           "name": "Domino String"
+        },
+        {
+          "rating": 1100,
+          "url": "https://codeforces.com/contest/2282/problem/A",
+          "name": "Nearest Exit"
+        },
+        {
+          "rating": 1200,
+          "url": "https://codeforces.com/contest/2294/problem/C",
+          "name": "Double Split Experiment"
+        },
+        {
+          "rating": 1700,
+          "url": "https://codeforces.com/contest/2294/problem/D",
+          "name": "Drama"
         }
       ]
     },
@@ -470,7 +498,8 @@
         1600,
         1500,
         1500,
-        1500
+        1500,
+        1600
       ],
       "problems": [
         {
@@ -499,7 +528,7 @@
           "name": "Potions (Hard Version)"
         },
         {
-          "rating": null,
+          "rating": 1600,
           "url": "https://codeforces.com/contest/2292/problem/E",
           "name": "Blush"
         }
@@ -507,75 +536,89 @@
     },
     "2026-12-01": {
       "count": 6,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1700,
+      "ratings": [
+        1200,
+        1000,
+        800,
+        800,
+        1700,
+        1200
+      ],
       "problems": [
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2292/problem/D",
-          "name": "Unexpected Precipitation"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2292/problem/C",
-          "name": "Finding Shapes in the Clouds"
-        },
-        {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2292/problem/B",
           "name": "Grapefruit Juice"
         },
         {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2292/problem/A",
           "name": "Picnic for Two"
         },
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2289/problem/D",
-          "name": "Problem from Yuzhnouralsk"
+          "rating": 1000,
+          "url": "https://codeforces.com/contest/2292/problem/C",
+          "name": "Finding Shapes in the Clouds"
         },
         {
-          "rating": null,
+          "rating": 1200,
+          "url": "https://codeforces.com/contest/2292/problem/D",
+          "name": "Unexpected Precipitation"
+        },
+        {
+          "rating": 1200,
           "url": "https://codeforces.com/contest/2289/problem/C",
           "name": "Problem from Ust-Katav"
+        },
+        {
+          "rating": 1700,
+          "url": "https://codeforces.com/contest/2289/problem/D",
+          "name": "Problem from Yuzhnouralsk"
         }
       ]
     },
     "2026-11-30": {
       "count": 6,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1700,
+      "ratings": [
+        900,
+        800,
+        1700,
+        1200,
+        1600,
+        1000
+      ],
       "problems": [
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2289/problem/B",
-          "name": "Problem from Chebarkul"
-        },
-        {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2289/problem/A",
           "name": "Problem from Dolgoderevenskoye"
         },
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2288/problem/D",
-          "name": "Satori Komeiji and the Metro"
+          "rating": 900,
+          "url": "https://codeforces.com/contest/2289/problem/B",
+          "name": "Problem from Chebarkul"
         },
         {
-          "rating": null,
+          "rating": 1000,
+          "url": "https://codeforces.com/contest/2288/problem/B1",
+          "name": "Yukari Yakumo and the Boundary Stones (Easy Version)"
+        },
+        {
+          "rating": 1200,
           "url": "https://codeforces.com/contest/2288/problem/C",
           "name": "Reimu Hakurei and the Youkai"
         },
         {
-          "rating": null,
+          "rating": 1600,
           "url": "https://codeforces.com/contest/2288/problem/B2",
           "name": "Yukari Yakumo and the Boundary Stones (Hard Version)"
         },
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2288/problem/B1",
-          "name": "Yukari Yakumo and the Boundary Stones (Easy Version)"
+          "rating": 1700,
+          "url": "https://codeforces.com/contest/2288/problem/D",
+          "name": "Satori Komeiji and the Metro"
         }
       ]
     },
@@ -611,18 +654,19 @@
       "count": 2,
       "max_rating": 1400,
       "ratings": [
+        800,
         1400
       ],
       "problems": [
         {
+          "rating": 800,
+          "url": "https://codeforces.com/contest/2288/problem/A",
+          "name": "Youmu Konpaku and the Duel"
+        },
+        {
           "rating": 1400,
           "url": "https://codeforces.com/contest/2285/problem/C",
           "name": "Max Substitution"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2288/problem/A",
-          "name": "Youmu Konpaku and the Duel"
         }
       ]
     },
@@ -802,38 +846,43 @@
       "count": 6,
       "max_rating": 1400,
       "ratings": [
+        1300,
+        1100,
+        900,
+        800,
+        800,
         1400
       ],
       "problems": [
         {
-          "rating": 1400,
-          "url": "https://codeforces.com/contest/2280/problem/C",
-          "name": "Reverse and Double"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2290/problem/E",
-          "name": "Avalanche"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2290/problem/D",
-          "name": "Letters Down"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2290/problem/C",
-          "name": "Books on a Shelf"
-        },
-        {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2290/problem/B",
           "name": "Stubborn Pen"
         },
         {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2290/problem/A",
           "name": "Three Piles"
+        },
+        {
+          "rating": 900,
+          "url": "https://codeforces.com/contest/2290/problem/C",
+          "name": "Books on a Shelf"
+        },
+        {
+          "rating": 1100,
+          "url": "https://codeforces.com/contest/2290/problem/D",
+          "name": "Letters Down"
+        },
+        {
+          "rating": 1300,
+          "url": "https://codeforces.com/contest/2290/problem/E",
+          "name": "Avalanche"
+        },
+        {
+          "rating": 1400,
+          "url": "https://codeforces.com/contest/2280/problem/C",
+          "name": "Reverse and Double"
         }
       ]
     },
@@ -3674,15 +3723,33 @@
     }
   },
   "rating_dist": {
-    "<1200": 177,
-    "1200-1399": 62,
+    "<1200": 193,
+    "1200-1399": 68,
     "1400-1599": 61,
-    "1600-1899": 36,
+    "1600-1899": 42,
     "1900-2099": 6,
     ">=2100": 9,
-    "Unrated": 58
+    "Unrated": 32
   },
   "recent_submissions": [
+    {
+      "contestId": 2300,
+      "index": "B",
+      "name": "Fish Love Bottle",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-28T09:31:53+00:00",
+      "url": "https://codeforces.com/contest/2300/problem/B"
+    },
+    {
+      "contestId": 2300,
+      "index": "A",
+      "name": "Blue Candies Only",
+      "rating": null,
+      "verdict": "OK",
+      "time": "2026-12-28T09:08:23+00:00",
+      "url": "https://codeforces.com/contest/2300/problem/A"
+    },
     {
       "contestId": 2188,
       "index": "C",
@@ -3754,24 +3821,6 @@
       "verdict": "OK",
       "time": "2026-12-24T16:35:30+00:00",
       "url": "https://codeforces.com/contest/2305/problem/F"
-    },
-    {
-      "contestId": 2305,
-      "index": "E",
-      "name": "No Trace",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-24T16:13:54+00:00",
-      "url": "https://codeforces.com/contest/2305/problem/E"
-    },
-    {
-      "contestId": 2305,
-      "index": "D",
-      "name": "Separate Lily Pads",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-24T15:41:35+00:00",
-      "url": "https://codeforces.com/contest/2305/problem/D"
     }
   ],
   "cf_rating_history": [
