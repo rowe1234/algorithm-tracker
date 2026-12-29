@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29 10:03:05 UTC",
-  "total_ac": 753,
+  "updated_at": "2026-12-29 18:03:42 UTC",
+  "total_ac": 754,
   "cf_info": {
     "rating": 1610,
     "maxRating": 1610,
@@ -14,7 +14,7 @@
     "AtCoder": "https://atcoder.jp/users/Rowe"
   },
   "platforms": {
-    "Codeforces": 411,
+    "Codeforces": 412,
     "Luogu": 337,
     "Nowcoder": 0,
     "AtCoder": 5
@@ -24,30 +24,48 @@
     "Nowcoder": true
   },
   "daily_stats": {
-    "2026-12-28": {
-      "count": 2,
-      "max_rating": 0,
-      "ratings": [],
+    "2026-12-29": {
+      "count": 1,
+      "max_rating": 1500,
+      "ratings": [
+        1500
+      ],
       "problems": [
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2300/problem/B",
-          "name": "Fish Love Bottle"
-        },
+          "rating": 1500,
+          "url": "https://codeforces.com/contest/2300/problem/D",
+          "name": "As for Me, I Like Myself Very Much"
+        }
+      ]
+    },
+    "2026-12-28": {
+      "count": 2,
+      "max_rating": 900,
+      "ratings": [
+        900,
+        800
+      ],
+      "problems": [
         {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2300/problem/A",
           "name": "Blue Candies Only"
+        },
+        {
+          "rating": 900,
+          "url": "https://codeforces.com/contest/2300/problem/B",
+          "name": "Fish Love Bottle"
         }
       ]
     },
     "2026-12-27": {
       "count": 4,
-      "max_rating": 1300,
+      "max_rating": 1400,
       "ratings": [
         1300,
         1000,
-        800
+        800,
+        1400
       ],
       "problems": [
         {
@@ -66,7 +84,7 @@
           "name": "Restricted Sorting"
         },
         {
-          "rating": null,
+          "rating": 1400,
           "url": "https://codeforces.com/contest/2300/problem/C",
           "name": "Between Neighbors"
         }
@@ -74,55 +92,65 @@
     },
     "2026-12-25": {
       "count": 2,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1600,
+      "ratings": [
+        1600,
+        1400
+      ],
       "problems": [
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2305/problem/F",
-          "name": "Tour Guides"
-        },
-        {
-          "rating": null,
+          "rating": 1400,
           "url": "https://codeforces.com/contest/2305/problem/E",
           "name": "No Trace"
+        },
+        {
+          "rating": 1600,
+          "url": "https://codeforces.com/contest/2305/problem/F",
+          "name": "Tour Guides"
         }
       ]
     },
     "2026-12-24": {
       "count": 4,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1300,
+      "ratings": [
+        1300,
+        1000,
+        800,
+        800
+      ],
       "problems": [
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2305/problem/D",
-          "name": "Separate Lily Pads"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2305/problem/C",
-          "name": "Who Clapped?"
-        },
-        {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2305/problem/B",
           "name": "Stable Wall"
         },
         {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2305/problem/A",
           "name": "Quiet-Hour Alarm"
+        },
+        {
+          "rating": 1000,
+          "url": "https://codeforces.com/contest/2305/problem/C",
+          "name": "Who Clapped?"
+        },
+        {
+          "rating": 1300,
+          "url": "https://codeforces.com/contest/2305/problem/D",
+          "name": "Separate Lily Pads"
         }
       ]
     },
     "2026-12-23": {
       "count": 1,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1400,
+      "ratings": [
+        1400
+      ],
       "problems": [
         {
-          "rating": null,
+          "rating": 1400,
           "url": "https://codeforces.com/contest/2304/problem/F1",
           "name": "Monkey on Trees (Easy Version)"
         }
@@ -130,33 +158,39 @@
     },
     "2026-12-22": {
       "count": 5,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1300,
+      "ratings": [
+        1300,
+        1100,
+        900,
+        800,
+        800
+      ],
       "problems": [
         {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2304/problem/E",
-          "name": "One-Step Shuffle"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2304/problem/D",
-          "name": "Ooowl"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2304/problem/C",
-          "name": "Minimum Difference"
-        },
-        {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2304/problem/B",
           "name": "The Last Piece"
         },
         {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2304/problem/A",
           "name": "Tired Knights"
+        },
+        {
+          "rating": 900,
+          "url": "https://codeforces.com/contest/2304/problem/C",
+          "name": "Minimum Difference"
+        },
+        {
+          "rating": 1100,
+          "url": "https://codeforces.com/contest/2304/problem/D",
+          "name": "Ooowl"
+        },
+        {
+          "rating": 1300,
+          "url": "https://codeforces.com/contest/2304/problem/E",
+          "name": "One-Step Shuffle"
         }
       ]
     },
@@ -176,11 +210,13 @@
     },
     "2026-12-18": {
       "count": 1,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1000,
+      "ratings": [
+        1000
+      ],
       "problems": [
         {
-          "rating": null,
+          "rating": 1000,
           "url": "https://codeforces.com/contest/2296/problem/D",
           "name": "DevOps Best Practices 2"
         }
@@ -234,9 +270,10 @@
     },
     "2026-12-13": {
       "count": 2,
-      "max_rating": 1800,
+      "max_rating": 2100,
       "ratings": [
-        1800
+        1800,
+        2100
       ],
       "problems": [
         {
@@ -245,7 +282,7 @@
           "name": "Anti-Productive"
         },
         {
-          "rating": null,
+          "rating": 2100,
           "url": "https://codeforces.com/contest/2295/problem/G",
           "name": "Shortest Statement Ever"
         }
@@ -253,11 +290,13 @@
     },
     "2026-12-12": {
       "count": 1,
-      "max_rating": 0,
-      "ratings": [],
+      "max_rating": 1800,
+      "ratings": [
+        1800
+      ],
       "problems": [
         {
-          "rating": null,
+          "rating": 1800,
           "url": "https://codeforces.com/contest/2295/problem/F",
           "name": "Monkey Jumps"
         }
@@ -267,38 +306,43 @@
       "count": 6,
       "max_rating": 1500,
       "ratings": [
+        1300,
+        1100,
+        900,
+        800,
+        800,
         1500
       ],
       "problems": [
         {
-          "rating": 1500,
-          "url": "https://codeforces.com/contest/1516/problem/B",
-          "name": "AGAGA XOOORRR"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2295/problem/E",
-          "name": "Division Path"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2295/problem/D",
-          "name": "Big Jumps"
-        },
-        {
-          "rating": null,
-          "url": "https://codeforces.com/contest/2295/problem/C",
-          "name": "Tedious Problem"
-        },
-        {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2295/problem/B",
           "name": "Banana Boxes"
         },
         {
-          "rating": null,
+          "rating": 800,
           "url": "https://codeforces.com/contest/2295/problem/A",
           "name": "Keys and Lockers"
+        },
+        {
+          "rating": 900,
+          "url": "https://codeforces.com/contest/2295/problem/C",
+          "name": "Tedious Problem"
+        },
+        {
+          "rating": 1100,
+          "url": "https://codeforces.com/contest/2295/problem/D",
+          "name": "Big Jumps"
+        },
+        {
+          "rating": 1300,
+          "url": "https://codeforces.com/contest/2295/problem/E",
+          "name": "Division Path"
+        },
+        {
+          "rating": 1500,
+          "url": "https://codeforces.com/contest/1516/problem/B",
+          "name": "AGAGA XOOORRR"
         }
       ]
     },
@@ -3723,20 +3767,29 @@
     }
   },
   "rating_dist": {
-    "<1200": 193,
-    "1200-1399": 68,
-    "1400-1599": 61,
-    "1600-1899": 42,
+    "<1200": 207,
+    "1200-1399": 71,
+    "1400-1599": 65,
+    "1600-1899": 44,
     "1900-2099": 6,
-    ">=2100": 9,
-    "Unrated": 32
+    ">=2100": 10,
+    "Unrated": 9
   },
   "recent_submissions": [
     {
       "contestId": 2300,
+      "index": "D",
+      "name": "As for Me, I Like Myself Very Much",
+      "rating": 1500,
+      "verdict": "OK",
+      "time": "2026-12-29T13:36:28+00:00",
+      "url": "https://codeforces.com/contest/2300/problem/D"
+    },
+    {
+      "contestId": 2300,
       "index": "B",
       "name": "Fish Love Bottle",
-      "rating": null,
+      "rating": 900,
       "verdict": "OK",
       "time": "2026-12-28T09:31:53+00:00",
       "url": "https://codeforces.com/contest/2300/problem/B"
@@ -3745,7 +3798,7 @@
       "contestId": 2300,
       "index": "A",
       "name": "Blue Candies Only",
-      "rating": null,
+      "rating": 800,
       "verdict": "OK",
       "time": "2026-12-28T09:08:23+00:00",
       "url": "https://codeforces.com/contest/2300/problem/A"
@@ -3808,19 +3861,10 @@
       "contestId": 2300,
       "index": "C",
       "name": "Between Neighbors",
-      "rating": null,
+      "rating": 1400,
       "verdict": "OK",
       "time": "2026-12-26T17:44:11+00:00",
       "url": "https://codeforces.com/contest/2300/problem/C"
-    },
-    {
-      "contestId": 2305,
-      "index": "F",
-      "name": "Tour Guides",
-      "rating": null,
-      "verdict": "OK",
-      "time": "2026-12-24T16:35:30+00:00",
-      "url": "https://codeforces.com/contest/2305/problem/F"
     }
   ],
   "cf_rating_history": [
@@ -4073,14 +4117,6 @@
   },
   "upcoming_contests": [
     {
-      "platform": "Codeforces",
-      "name": "",
-      "url": "https://codeforces.com/contest/2301",
-      "start": "2026-12-29T14:35:00Z",
-      "duration": 10800,
-      "color": "#00d4ff"
-    },
-    {
       "platform": "AtCoder",
       "name": "",
       "url": "https://atcoder.jp/contests/abc491",
@@ -4135,6 +4171,14 @@
       "start": "2027-01-11T04:00:00Z",
       "duration": 21600,
       "color": "#a882ff"
+    },
+    {
+      "platform": "Codeforces",
+      "name": "",
+      "url": "https://codeforces.com/contest/2308",
+      "start": "2027-01-12T14:35:00Z",
+      "duration": 7200,
+      "color": "#00d4ff"
     },
     {
       "platform": "AtCoder",
