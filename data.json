@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02 14:04:54 UTC",
-  "total_ac": 337,
+  "updated_at": "2027-01-02 19:28:29 UTC",
+  "total_ac": 342,
   "cf_info": {
     "rating": 1610,
     "maxRating": 1610,
@@ -17,7 +17,7 @@
     "Codeforces": 0,
     "Luogu": 337,
     "Nowcoder": 0,
-    "AtCoder": 0
+    "AtCoder": 5
   },
   "manual": {
     "Luogu": false,
@@ -27,8 +27,52 @@
   "rating_dist": {},
   "recent_submissions": [],
   "cf_rating_history": [],
-  "atcoder_daily_stats": {},
-  "atcoder_rating_dist": {},
+  "atcoder_daily_stats": {
+    "2026-08-18": {
+      "count": 1,
+      "problems": [
+        {
+          "rating": null,
+          "url": "https://atcoder.jp/contests/past17-open/tasks/past17_o",
+          "name": "整地クエリ"
+        }
+      ]
+    },
+    "2026-10-26": {
+      "count": 4,
+      "problems": [
+        {
+          "rating": null,
+          "url": "https://atcoder.jp/contests/awc0186/tasks/awc0186_a",
+          "name": "The Last Line of a School Song"
+        },
+        {
+          "rating": null,
+          "url": "https://atcoder.jp/contests/awc0186/tasks/awc0186_b",
+          "name": "Swimming Practice"
+        },
+        {
+          "rating": null,
+          "url": "https://atcoder.jp/contests/awc0186/tasks/awc0186_c",
+          "name": "Checking Weather on Consecutive Days"
+        },
+        {
+          "rating": null,
+          "url": "https://atcoder.jp/contests/awc0186/tasks/awc0186_d",
+          "name": "Installation of Street Lights"
+        }
+      ]
+    }
+  },
+  "atcoder_rating_dist": {
+    "<400": 0,
+    "400-799": 0,
+    "800-1199": 0,
+    "1200-1599": 0,
+    "1600-1999": 0,
+    ">=2000": 0,
+    "Unrated": 5
+  },
   "upcoming_contests": [
     {
       "platform": "Codeforces",
